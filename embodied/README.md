@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-01 | [ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision](2026-12-01-alv.md) | 把 VLA倒过来学 | [B站](https://www.bilibili.com/video/BV1YV1vznExg) |
 | 2026-11-29 | [Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](2026-11-29-boundary-aware-policy-learning-for-agent.md) | 机器人失败常在交接那一刻 | [B站](https://www.bilibili.com/video/BV1MT1LzXEFF) |
 | 2026-11-28 | [Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures](2026-11-28-beyond-the-happy-path.md) | 机器人抓歪了世界模型看不懂 | [B站](https://www.bilibili.com/video/BV1eA1MzGEwh) |
 | 2026-11-27 | [Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies](2026-11-27-embodied-ai-fails-the-mirror-test.md) | 一面镜子让机器人失灵 | [B站](https://www.bilibili.com/video/BV1f11xziEhk) |

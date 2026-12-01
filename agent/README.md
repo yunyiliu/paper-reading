@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-01 | [Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning](2026-12-01-maco-rl.md) | 四种活混着练一个模型全学 | [B站](https://www.bilibili.com/video/BV1XV1vzJEkn) |
 | 2026-11-29 | [OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](2026-11-29-os-omni.md) | Linux超过人类iOS不到一半 | [B站](https://www.bilibili.com/video/BV1Mu1LzHEAH) |
 | 2026-11-28 | [Letting Models Manage Their Own Context: Where We Stand](2026-11-28-letting-models-manage-their-own-context.md) | 上下文快满了该让谁来删 | [B站](https://www.bilibili.com/video/BV19A1MzGEob) |
 | 2026-11-27 | [Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents](2026-11-27-don-t-sleep-keep-watch.md) | 让小模型替Agent盯屏幕 | [B站](https://www.bilibili.com/video/BV1Zm1xzNEtL) |

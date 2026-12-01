@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-01 | [LiT: Towards Efficient Training for Continual Learning Intelligence](2026-12-01-lit.md) | 随机挑权重训练忘得比LoRA少 | [B站](https://www.bilibili.com/video/BV1VV1vznEta) |
 | 2026-11-29 | [Revisiting LLMs as Context Engineers](2026-11-29-revisiting-llms-as-context-engineers.md) | 自动提示优化15个设置仅5个显著提升 | [B站](https://www.bilibili.com/video/BV1MT1LzXESV) |
 | 2026-11-28 | [Beyond Self-Consistency: Recursive Self-Improvement at Test Time](2026-11-28-beyond-self-consistency.md) | 不靠多数投票让模型自己改对 | [B站](https://www.bilibili.com/video/BV1YA1MzGEfX) |
 | 2026-11-27 | [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](2026-11-27-stable-gated-deltanet-2.md) | 线性注意力为什么会训崩 | [B站](https://www.bilibili.com/video/BV1Em1xzKEuZ) |

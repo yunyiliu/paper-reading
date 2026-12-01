@@ -10,6 +10,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-01 | [Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning](agent/2026-12-01-maco-rl.md) | 四种活混着练一个模型全学 | [B站](https://www.bilibili.com/video/BV1XV1vzJEkn) |
 | 2026-11-29 | [OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](agent/2026-11-29-os-omni.md) | Linux超过人类iOS不到一半 | [B站](https://www.bilibili.com/video/BV1Mu1LzHEAH) |
 | 2026-11-28 | [Letting Models Manage Their Own Context: Where We Stand](agent/2026-11-28-letting-models-manage-their-own-context.md) | 上下文快满了该让谁来删 | [B站](https://www.bilibili.com/video/BV19A1MzGEob) |
 | 2026-11-27 | [Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents](agent/2026-11-27-don-t-sleep-keep-watch.md) | 让小模型替Agent盯屏幕 | [B站](https://www.bilibili.com/video/BV1Zm1xzNEtL) |
@@ -59,6 +60,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-01 | [Native Scalable Memory Models with Transformers](cv/2026-12-01-native-scalable-memory-models-with-trans.md) | 给视觉模型装上记忆 | [B站](https://www.bilibili.com/video/BV1YV1vznEHd) |
 | 2026-11-29 | [Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models](cv/2026-11-29-solve-vision-with-code.md) | 写段代码赢了视频模型 | [B站](https://www.bilibili.com/video/BV1Tu1LzHEpG) |
 | 2026-11-28 | [DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers](cv/2026-11-28-dylomo-dit.md) | 算力用在刀刃上扩散模型新架构 | [B站](https://www.bilibili.com/video/BV19A1MzGEEW) |
 | 2026-11-27 | [Improving and Expanding Video Editing Capabilities Without Videos](cv/2026-11-27-improving-and-expanding-video-editing-ca.md) | 只用图片教会视频改动作 | [B站](https://www.bilibili.com/video/BV1Em1xzKEg6) |
@@ -107,6 +109,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-01 | [LiT: Towards Efficient Training for Continual Learning Intelligence](nlp/2026-12-01-lit.md) | 随机挑权重训练忘得比LoRA少 | [B站](https://www.bilibili.com/video/BV1VV1vznEta) |
 | 2026-11-29 | [Revisiting LLMs as Context Engineers](nlp/2026-11-29-revisiting-llms-as-context-engineers.md) | 自动提示优化15个设置仅5个显著提升 | [B站](https://www.bilibili.com/video/BV1MT1LzXESV) |
 | 2026-11-28 | [Beyond Self-Consistency: Recursive Self-Improvement at Test Time](nlp/2026-11-28-beyond-self-consistency.md) | 不靠多数投票让模型自己改对 | [B站](https://www.bilibili.com/video/BV1YA1MzGEfX) |
 | 2026-11-27 | [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](nlp/2026-11-27-stable-gated-deltanet-2.md) | 线性注意力为什么会训崩 | [B站](https://www.bilibili.com/video/BV1Em1xzKEuZ) |
@@ -153,6 +156,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-01 | [ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision](embodied/2026-12-01-alv.md) | 把 VLA倒过来学 | [B站](https://www.bilibili.com/video/BV1YV1vznExg) |
 | 2026-11-29 | [Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](embodied/2026-11-29-boundary-aware-policy-learning-for-agent.md) | 机器人失败常在交接那一刻 | [B站](https://www.bilibili.com/video/BV1MT1LzXEFF) |
 | 2026-11-28 | [Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures](embodied/2026-11-28-beyond-the-happy-path.md) | 机器人抓歪了世界模型看不懂 | [B站](https://www.bilibili.com/video/BV1eA1MzGEwh) |
 | 2026-11-27 | [Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies](embodied/2026-11-27-embodied-ai-fails-the-mirror-test.md) | 一面镜子让机器人失灵 | [B站](https://www.bilibili.com/video/BV1f11xziEhk) |
