@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-02 | [Skill-Venus: Towards Agent-Oriented Skill Search](2026-12-02-skill-venus.md) | 让Agent边干活边找技能 | [B站](https://www.bilibili.com/video/BV1Rr1kzGE1N) |
 | 2026-12-01 | [Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning](2026-12-01-maco-rl.md) | 四种活混着练一个模型全学 | [B站](https://www.bilibili.com/video/BV1XV1vzJEkn) |
 | 2026-11-29 | [OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](2026-11-29-os-omni.md) | Linux超过人类iOS不到一半 | [B站](https://www.bilibili.com/video/BV1Mu1LzHEAH) |
 | 2026-11-28 | [Letting Models Manage Their Own Context: Where We Stand](2026-11-28-letting-models-manage-their-own-context.md) | 上下文快满了该让谁来删 | [B站](https://www.bilibili.com/video/BV19A1MzGEob) |

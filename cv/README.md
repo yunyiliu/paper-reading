@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-02 | [EponaX: Recipes for Training and Deploying World-Action Models in the Real World](2026-12-02-eponax.md) | 跑分差不多上车差很多 | [B站](https://www.bilibili.com/video/BV1jr1kz5Eec) |
 | 2026-12-01 | [Native Scalable Memory Models with Transformers](2026-12-01-native-scalable-memory-models-with-trans.md) | 给视觉模型装上记忆 | [B站](https://www.bilibili.com/video/BV1YV1vznEHd) |
 | 2026-11-29 | [Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models](2026-11-29-solve-vision-with-code.md) | 写段代码赢了视频模型 | [B站](https://www.bilibili.com/video/BV1Tu1LzHEpG) |
 | 2026-11-28 | [DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers](2026-11-28-dylomo-dit.md) | 算力用在刀刃上扩散模型新架构 | [B站](https://www.bilibili.com/video/BV19A1MzGEEW) |
