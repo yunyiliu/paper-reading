@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-03 | [Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](2026-12-03-neso.md) | 零示范纯仿真大模型自学控机械臂 | [B站](https://www.bilibili.com/video/BV1BukrziEpo) |
 | 2026-12-02 | [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](2026-12-02-roboharness-rl.md) | 小模型操控机械臂靠试错自己变强 | [B站](https://www.bilibili.com/video/BV1qz1kz1EUm) |
 | 2026-12-01 | [ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision](2026-12-01-alv.md) | 把 VLA倒过来学 | [B站](https://www.bilibili.com/video/BV1YV1vznExg) |
 | 2026-11-29 | [Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](2026-11-29-boundary-aware-policy-learning-for-agent.md) | 机器人失败常在交接那一刻 | [B站](https://www.bilibili.com/video/BV1MT1LzXEFF) |
