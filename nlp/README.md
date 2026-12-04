@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-04 | [Endogenous Forgetting in RL Post-Training](2026-12-04-endogenous-forgetting-in-rl-post-trainin.md) | 模型边学新题边忘旧题 | [B站](https://www.bilibili.com/video/BV1qPkxz9EMN) |
 | 2026-12-03 | [EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](2026-12-03-evalopt.md) | 一次没改好不等于方向错 | [B站](https://www.bilibili.com/video/BV1BukrziEp8) |
 | 2026-12-02 | [More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation](2026-12-02-more-informed-teachers-less-reliable-sup.md) | 老师懂得更多学生却没学更好 | [B站](https://www.bilibili.com/video/BV1ir1kz5E7W) |
 | 2026-12-01 | [LiT: Towards Efficient Training for Continual Learning Intelligence](2026-12-01-lit.md) | 随机挑权重训练忘得比LoRA少 | [B站](https://www.bilibili.com/video/BV1VV1vznEta) |

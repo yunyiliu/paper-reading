@@ -10,6 +10,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-04 | [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](agent/2026-12-04-envopt.md) | 让Agent造环境一轮比一轮强 | [B站](https://www.bilibili.com/video/BV1vPkxz9EBc) |
 | 2026-12-03 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](agent/2026-12-03-freehand.md) | 框架管得越少强模型反而越强 | [B站](https://www.bilibili.com/video/BV173krzNEMZ) |
 | 2026-12-02 | [Skill-Venus: Towards Agent-Oriented Skill Search](agent/2026-12-02-skill-venus.md) | 让Agent边干活边找技能 | [B站](https://www.bilibili.com/video/BV1Rr1kzGE1N) |
 | 2026-12-01 | [Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning](agent/2026-12-01-maco-rl.md) | 四种活混着练一个模型全学 | [B站](https://www.bilibili.com/video/BV1XV1vzJEkn) |
@@ -62,6 +63,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-04 | [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](cv/2026-12-04-beers.md) | 不接扩散模型VLM也能画图 | [B站](https://www.bilibili.com/video/BV1iPkxz9EUD) |
 | 2026-12-03 | [When Does Temporal Grounding Help Video Reasoning?](cv/2026-12-03-when-does-temporal-grounding-help-video-.md) | 模型指给你看的未必是它用的 | [B站](https://www.bilibili.com/video/BV1EukrziEt5) |
 | 2026-12-02 | [EponaX: Recipes for Training and Deploying World-Action Models in the Real World](cv/2026-12-02-eponax.md) | 跑分差不多上车差很多 | [B站](https://www.bilibili.com/video/BV1jr1kz5Eec) |
 | 2026-12-01 | [Native Scalable Memory Models with Transformers](cv/2026-12-01-native-scalable-memory-models-with-trans.md) | 给视觉模型装上记忆 | [B站](https://www.bilibili.com/video/BV1YV1vznEHd) |
@@ -113,6 +115,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-04 | [Endogenous Forgetting in RL Post-Training](nlp/2026-12-04-endogenous-forgetting-in-rl-post-trainin.md) | 模型边学新题边忘旧题 | [B站](https://www.bilibili.com/video/BV1qPkxz9EMN) |
 | 2026-12-03 | [EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](nlp/2026-12-03-evalopt.md) | 一次没改好不等于方向错 | [B站](https://www.bilibili.com/video/BV1BukrziEp8) |
 | 2026-12-02 | [More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation](nlp/2026-12-02-more-informed-teachers-less-reliable-sup.md) | 老师懂得更多学生却没学更好 | [B站](https://www.bilibili.com/video/BV1ir1kz5E7W) |
 | 2026-12-01 | [LiT: Towards Efficient Training for Continual Learning Intelligence](nlp/2026-12-01-lit.md) | 随机挑权重训练忘得比LoRA少 | [B站](https://www.bilibili.com/video/BV1VV1vznEta) |
@@ -162,6 +165,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-04 | [Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training](embodied/2026-12-04-mem-ttt.md) | 让机器人记住看不见的 | [B站](https://www.bilibili.com/video/BV1UHkxzGE5Y) |
 | 2026-12-03 | [Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](embodied/2026-12-03-neso.md) | 零示范纯仿真大模型自学控机械臂 | [B站](https://www.bilibili.com/video/BV1BukrziEpo) |
 | 2026-12-02 | [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](embodied/2026-12-02-roboharness-rl.md) | 小模型操控机械臂靠试错自己变强 | [B站](https://www.bilibili.com/video/BV1qz1kz1EUm) |
 | 2026-12-01 | [ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision](embodied/2026-12-01-alv.md) | 把 VLA倒过来学 | [B站](https://www.bilibili.com/video/BV1YV1vznExg) |

@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-04 | [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](2026-12-04-envopt.md) | 让Agent造环境一轮比一轮强 | [B站](https://www.bilibili.com/video/BV1vPkxz9EBc) |
 | 2026-12-03 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](2026-12-03-freehand.md) | 框架管得越少强模型反而越强 | [B站](https://www.bilibili.com/video/BV173krzNEMZ) |
 | 2026-12-02 | [Skill-Venus: Towards Agent-Oriented Skill Search](2026-12-02-skill-venus.md) | 让Agent边干活边找技能 | [B站](https://www.bilibili.com/video/BV1Rr1kzGE1N) |
 | 2026-12-01 | [Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning](2026-12-01-maco-rl.md) | 四种活混着练一个模型全学 | [B站](https://www.bilibili.com/video/BV1XV1vzJEkn) |
