@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-05 | [Agentic Geometric Perception](2026-12-05-agentic-geometric-perception.md) | 每张图都现写一段程序 | [B站](https://www.bilibili.com/video/BV12FkezbEci) |
 | 2026-12-04 | [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](2026-12-04-beers.md) | 不接扩散模型VLM也能画图 | [B站](https://www.bilibili.com/video/BV1iPkxz9EUD) |
 | 2026-12-03 | [When Does Temporal Grounding Help Video Reasoning?](2026-12-03-when-does-temporal-grounding-help-video-.md) | 模型指给你看的未必是它用的 | [B站](https://www.bilibili.com/video/BV1EukrziEt5) |
 | 2026-12-02 | [EponaX: Recipes for Training and Deploying World-Action Models in the Real World](2026-12-02-eponax.md) | 跑分差不多上车差很多 | [B站](https://www.bilibili.com/video/BV1jr1kz5Eec) |

@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-05 | [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](2026-12-05-toward-agentic-robotics.md) | 大模型怎么接机器人的手 | [B站](https://www.bilibili.com/video/BV11FkezbErY) |
 | 2026-12-04 | [Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training](2026-12-04-mem-ttt.md) | 让机器人记住看不见的 | [B站](https://www.bilibili.com/video/BV1UHkxzGE5Y) |
 | 2026-12-03 | [Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](2026-12-03-neso.md) | 零示范纯仿真大模型自学控机械臂 | [B站](https://www.bilibili.com/video/BV1BukrziEpo) |
 | 2026-12-02 | [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](2026-12-02-roboharness-rl.md) | 小模型操控机械臂靠试错自己变强 | [B站](https://www.bilibili.com/video/BV1qz1kz1EUm) |
