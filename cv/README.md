@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-06 | [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](2026-12-06-seoul-world-model-2.md) | 暴雨落在首尔会淹成什么样 | [B站](https://www.bilibili.com/video/BV1ahCMzKEBc) |
 | 2026-12-05 | [Agentic Geometric Perception](2026-12-05-agentic-geometric-perception.md) | 每张图都现写一段程序 | [B站](https://www.bilibili.com/video/BV12FkezbEci) |
 | 2026-12-04 | [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](2026-12-04-beers.md) | 不接扩散模型VLM也能画图 | [B站](https://www.bilibili.com/video/BV1iPkxz9EUD) |
 | 2026-12-03 | [When Does Temporal Grounding Help Video Reasoning?](2026-12-03-when-does-temporal-grounding-help-video-.md) | 模型指给你看的未必是它用的 | [B站](https://www.bilibili.com/video/BV1EukrziEt5) |

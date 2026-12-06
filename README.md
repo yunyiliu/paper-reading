@@ -10,6 +10,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-06 | [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](agent/2026-12-06-dr-tulu-2.md) | 不连真实网络也能练出搜索Agent | [B站](https://www.bilibili.com/video/BV1DhCMzKEDK) |
 | 2026-12-05 | [Grounded Policy Learning for Computer Use Agents](agent/2026-12-05-grounded-policy-learning-for-computer-us.md) | 让Agent先看屏幕再动手 | [B站](https://www.bilibili.com/video/BV1KFkez8EsU) |
 | 2026-12-04 | [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](agent/2026-12-04-envopt.md) | 让Agent造环境一轮比一轮强 | [B站](https://www.bilibili.com/video/BV1vPkxz9EBc) |
 | 2026-12-03 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](agent/2026-12-03-freehand.md) | 框架管得越少强模型反而越强 | [B站](https://www.bilibili.com/video/BV173krzNEMZ) |
@@ -64,6 +65,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-06 | [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](cv/2026-12-06-seoul-world-model-2.md) | 暴雨落在首尔会淹成什么样 | [B站](https://www.bilibili.com/video/BV1ahCMzKEBc) |
 | 2026-12-05 | [Agentic Geometric Perception](cv/2026-12-05-agentic-geometric-perception.md) | 每张图都现写一段程序 | [B站](https://www.bilibili.com/video/BV12FkezbEci) |
 | 2026-12-04 | [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](cv/2026-12-04-beers.md) | 不接扩散模型VLM也能画图 | [B站](https://www.bilibili.com/video/BV1iPkxz9EUD) |
 | 2026-12-03 | [When Does Temporal Grounding Help Video Reasoning?](cv/2026-12-03-when-does-temporal-grounding-help-video-.md) | 模型指给你看的未必是它用的 | [B站](https://www.bilibili.com/video/BV1EukrziEt5) |
@@ -117,6 +119,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-06 | [Towards Training Your Language Flow Model from Scratch](nlp/2026-12-06-towards-training-your-language-flow-mode.md) | 图像生成的方法拿来写文字 | [B站](https://www.bilibili.com/video/BV1ahCMzKEBE) |
 | 2026-12-05 | [Recurloop Transformer: Superposition Across Depth and Tokens](nlp/2026-12-05-recurloop-transformer.md) | 参数不变让模型横竖都循环 | [B站](https://www.bilibili.com/video/BV11FkezbErM) |
 | 2026-12-04 | [Endogenous Forgetting in RL Post-Training](nlp/2026-12-04-endogenous-forgetting-in-rl-post-trainin.md) | 模型边学新题边忘旧题 | [B站](https://www.bilibili.com/video/BV1qPkxz9EMN) |
 | 2026-12-03 | [EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](nlp/2026-12-03-evalopt.md) | 一次没改好不等于方向错 | [B站](https://www.bilibili.com/video/BV1BukrziEp8) |
@@ -168,6 +171,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-06 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](embodied/2026-12-06-sagevla-a2.md) | 没练过的新任务机器人直接上手 | [B站](https://www.bilibili.com/video/BV1YbCMzqEsk) |
 | 2026-12-05 | [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](embodied/2026-12-05-toward-agentic-robotics.md) | 大模型怎么接机器人的手 | [B站](https://www.bilibili.com/video/BV11FkezbErY) |
 | 2026-12-04 | [Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training](embodied/2026-12-04-mem-ttt.md) | 让机器人记住看不见的 | [B站](https://www.bilibili.com/video/BV1UHkxzGE5Y) |
 | 2026-12-03 | [Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](embodied/2026-12-03-neso.md) | 零示范纯仿真大模型自学控机械臂 | [B站](https://www.bilibili.com/video/BV1BukrziEpo) |
