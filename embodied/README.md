@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-07 | [Robots Should Not Start Over](2026-12-07-robots-should-not-start-over.md) | 机器人别再每次从头来 | [B站](https://www.bilibili.com/video/BV1aqkSzJEiU) |
 | 2026-12-06 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](2026-12-06-sagevla-a2.md) | 没练过的新任务机器人直接上手 | [B站](https://www.bilibili.com/video/BV1YbCMzqEsk) |
 | 2026-12-05 | [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](2026-12-05-toward-agentic-robotics.md) | 大模型怎么接机器人的手 | [B站](https://www.bilibili.com/video/BV11FkezbErY) |
 | 2026-12-04 | [Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training](2026-12-04-mem-ttt.md) | 让机器人记住看不见的 | [B站](https://www.bilibili.com/video/BV1UHkxzGE5Y) |

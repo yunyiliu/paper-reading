@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-07 | [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](2026-12-07-minimax-sparse-attention-2.md) | 稀疏注意力为什么不够快 | [B站](https://www.bilibili.com/video/BV13qkSzJEU9) |
 | 2026-12-06 | [Towards Training Your Language Flow Model from Scratch](2026-12-06-towards-training-your-language-flow-mode.md) | 图像生成的方法拿来写文字 | [B站](https://www.bilibili.com/video/BV1ahCMzKEBE) |
 | 2026-12-05 | [Recurloop Transformer: Superposition Across Depth and Tokens](2026-12-05-recurloop-transformer.md) | 参数不变让模型横竖都循环 | [B站](https://www.bilibili.com/video/BV11FkezbErM) |
 | 2026-12-04 | [Endogenous Forgetting in RL Post-Training](2026-12-04-endogenous-forgetting-in-rl-post-trainin.md) | 模型边学新题边忘旧题 | [B站](https://www.bilibili.com/video/BV1qPkxz9EMN) |
