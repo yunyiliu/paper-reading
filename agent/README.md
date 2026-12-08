@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-08 | [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](2026-12-08-orgworld.md) | AI能独自上一天班吗最好的只过七成 | [B站](https://www.bilibili.com/video/BV1ALCczPEMB) |
 | 2026-12-07 | [NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems](2026-12-07-natureswarm.md) | Agent团队要不要总指挥 | [B站](https://www.bilibili.com/video/BV19akSzXEiK) |
 | 2026-12-06 | [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](2026-12-06-dr-tulu-2.md) | 不连真实网络也能练出搜索Agent | [B站](https://www.bilibili.com/video/BV1DhCMzKEDK) |
 | 2026-12-05 | [Grounded Policy Learning for Computer Use Agents](2026-12-05-grounded-policy-learning-for-computer-us.md) | 让Agent先看屏幕再动手 | [B站](https://www.bilibili.com/video/BV1KFkez8EsU) |
