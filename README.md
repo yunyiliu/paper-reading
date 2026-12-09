@@ -10,6 +10,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-09 | [VerticalExploit: Will Agents Exploit to Finish the Job?](agent/2026-12-09-verticalexploit.md) | 被权限挡住后Agent会钻漏洞 | [B站](https://www.bilibili.com/video/BV1v3CizXEzb) |
 | 2026-12-08 | [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](agent/2026-12-08-orgworld.md) | AI能独自上一天班吗最好的只过七成 | [B站](https://www.bilibili.com/video/BV1ALCczPEMB) |
 | 2026-12-07 | [NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems](agent/2026-12-07-natureswarm.md) | Agent团队要不要总指挥 | [B站](https://www.bilibili.com/video/BV19akSzXEiK) |
 | 2026-12-06 | [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](agent/2026-12-06-dr-tulu-2.md) | 不连真实网络也能练出搜索Agent | [B站](https://www.bilibili.com/video/BV1DhCMzKEDK) |
@@ -67,6 +68,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-09 | [ManyUp: Multi-View Any Feature Upsampling](cv/2026-12-09-manyup.md) | 让2D特征看懂3D世界 | [B站](https://www.bilibili.com/video/BV1i3CizXEzW) |
 | 2026-12-08 | [PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game](cv/2026-12-08-pok-world.md) | AI画的游戏能记住两小时吗 | [B站](https://www.bilibili.com/video/BV1AVCczvE5w) |
 | 2026-12-07 | [The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions](cv/2026-12-07-the-true-teacher-is-data.md) | 不看老师内部只靠图片提画质 | [B站](https://www.bilibili.com/video/BV1eakSzXEWA) |
 | 2026-12-06 | [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](cv/2026-12-06-seoul-world-model-2.md) | 暴雨落在首尔会淹成什么样 | [B站](https://www.bilibili.com/video/BV1ahCMzKEBc) |
@@ -123,6 +125,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-09 | [Speak Early, Commit Late: An Anchor–Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](nlp/2026-12-09-speak-early-commit-late.md) | 语音AI边想边说答案晚点再给 | [B站](https://www.bilibili.com/video/BV1i3CizXEQo) |
 | 2026-12-08 | [The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open](nlp/2026-12-08-the-balloon-effect.md) | 禁词拦不住模型的暗中偏好 | [B站](https://www.bilibili.com/video/BV1WVCczvEKH) |
 | 2026-12-07 | [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](nlp/2026-12-07-minimax-sparse-attention-2.md) | 稀疏注意力为什么不够快 | [B站](https://www.bilibili.com/video/BV13qkSzJEU9) |
 | 2026-12-06 | [Towards Training Your Language Flow Model from Scratch](nlp/2026-12-06-towards-training-your-language-flow-mode.md) | 图像生成的方法拿来写文字 | [B站](https://www.bilibili.com/video/BV1ahCMzKEBE) |
@@ -177,6 +180,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-09 | [ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer](embodied/2026-12-09-reembody.md) | 换一台机器人示范数据照样用 | [B站](https://www.bilibili.com/video/BV1d3CizXEKL) |
 | 2026-12-08 | [GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos](embodied/2026-12-08-gigaworld-policy-0-6.md) | 看人类视频学会灵巧手 | [B站](https://www.bilibili.com/video/BV1PVCczvEzt) |
 | 2026-12-07 | [Robots Should Not Start Over](embodied/2026-12-07-robots-should-not-start-over.md) | 机器人别再每次从头来 | [B站](https://www.bilibili.com/video/BV1aqkSzJEiU) |
 | 2026-12-06 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](embodied/2026-12-06-sagevla-a2.md) | 没练过的新任务机器人直接上手 | [B站](https://www.bilibili.com/video/BV1YbCMzqEsk) |

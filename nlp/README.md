@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-09 | [Speak Early, Commit Late: An Anchor–Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](2026-12-09-speak-early-commit-late.md) | 语音AI边想边说答案晚点再给 | [B站](https://www.bilibili.com/video/BV1i3CizXEQo) |
 | 2026-12-08 | [The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open](2026-12-08-the-balloon-effect.md) | 禁词拦不住模型的暗中偏好 | [B站](https://www.bilibili.com/video/BV1WVCczvEKH) |
 | 2026-12-07 | [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](2026-12-07-minimax-sparse-attention-2.md) | 稀疏注意力为什么不够快 | [B站](https://www.bilibili.com/video/BV13qkSzJEU9) |
 | 2026-12-06 | [Towards Training Your Language Flow Model from Scratch](2026-12-06-towards-training-your-language-flow-mode.md) | 图像生成的方法拿来写文字 | [B站](https://www.bilibili.com/video/BV1ahCMzKEBE) |

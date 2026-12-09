@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-09 | [ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer](2026-12-09-reembody.md) | 换一台机器人示范数据照样用 | [B站](https://www.bilibili.com/video/BV1d3CizXEKL) |
 | 2026-12-08 | [GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos](2026-12-08-gigaworld-policy-0-6.md) | 看人类视频学会灵巧手 | [B站](https://www.bilibili.com/video/BV1PVCczvEzt) |
 | 2026-12-07 | [Robots Should Not Start Over](2026-12-07-robots-should-not-start-over.md) | 机器人别再每次从头来 | [B站](https://www.bilibili.com/video/BV1aqkSzJEiU) |
 | 2026-12-06 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](2026-12-06-sagevla-a2.md) | 没练过的新任务机器人直接上手 | [B站](https://www.bilibili.com/video/BV1YbCMzqEsk) |

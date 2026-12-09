@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-09 | [ManyUp: Multi-View Any Feature Upsampling](2026-12-09-manyup.md) | 让2D特征看懂3D世界 | [B站](https://www.bilibili.com/video/BV1i3CizXEzW) |
 | 2026-12-08 | [PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game](2026-12-08-pok-world.md) | AI画的游戏能记住两小时吗 | [B站](https://www.bilibili.com/video/BV1AVCczvE5w) |
 | 2026-12-07 | [The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions](2026-12-07-the-true-teacher-is-data.md) | 不看老师内部只靠图片提画质 | [B站](https://www.bilibili.com/video/BV1eakSzXEWA) |
 | 2026-12-06 | [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](2026-12-06-seoul-world-model-2.md) | 暴雨落在首尔会淹成什么样 | [B站](https://www.bilibili.com/video/BV1ahCMzKEBc) |
