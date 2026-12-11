@@ -6,7 +6,7 @@
 - 单位 Affiliation: 伦敦大学学院、南洋理工大学、卡内基梅隆大学等
 - 方向 Direction: CV
 - 讲解日期 Covered: 2026-11-29
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1Tu1LzHEpG)
+- 视频 Videos: [YouTube 中文](https://youtu.be/SJUmh5zz3Hg) · [YouTube English](https://youtu.be/gk4JQYlmIEQ) · [B站](https://www.bilibili.com/video/BV1Tu1LzHEpG)
 
 ## 中文讲解
 

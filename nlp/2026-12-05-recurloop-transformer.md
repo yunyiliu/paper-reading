@@ -6,7 +6,7 @@
 - 单位 Affiliation: 中关村学院、中关村人工智能研究院、中国科学技术大学、北京大学、中国科学院大学、南京大学
 - 方向 Direction: NLP
 - 讲解日期 Covered: 2026-12-05
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV11FkezbErM)
+- 视频 Videos: [YouTube 中文](https://youtu.be/Qv827oVZPaQ) · [YouTube English](https://youtu.be/K6SGEW9Mp78) · [B站](https://www.bilibili.com/video/BV11FkezbErM)
 
 ## 中文讲解
 

@@ -6,7 +6,7 @@
 - 单位 Affiliation: 特伦托大学
 - 方向 Direction: CV
 - 讲解日期 Covered: 2026-12-03
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1EukrziEt5)
+- 视频 Videos: [YouTube 中文](https://youtu.be/fdaHobdlrPM) · [YouTube English](https://youtu.be/Lqs7ha4Dv2Y) · [B站](https://www.bilibili.com/video/BV1EukrziEt5)
 
 ## 中文讲解
 

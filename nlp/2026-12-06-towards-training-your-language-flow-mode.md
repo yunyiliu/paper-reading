@@ -6,7 +6,7 @@
 - 单位 Affiliation: Black Forest Labs
 - 方向 Direction: NLP
 - 讲解日期 Covered: 2026-12-06
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1ahCMzKEBE)
+- 视频 Videos: [YouTube 中文](https://youtu.be/jn4G6_9gGWo) · [YouTube English](https://youtu.be/tBBZmw9f3Ss) · [B站](https://www.bilibili.com/video/BV1ahCMzKEBE)
 
 ## 中文讲解
 

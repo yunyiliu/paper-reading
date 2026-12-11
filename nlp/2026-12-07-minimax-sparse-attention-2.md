@@ -6,7 +6,7 @@
 - 单位 Affiliation: MiniMax
 - 方向 Direction: NLP
 - 讲解日期 Covered: 2026-12-07
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV13qkSzJEU9)
+- 视频 Videos: [YouTube 中文](https://youtu.be/KZ8qsH5vn0k) · [YouTube English](https://youtu.be/-3SF19nKXVE) · [B站](https://www.bilibili.com/video/BV13qkSzJEU9)
 
 ## 中文讲解
 

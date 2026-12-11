@@ -6,7 +6,7 @@
 - 单位 Affiliation: 新加坡国立大学、中国科学技术大学、芝加哥大学等
 - 方向 Direction: NLP
 - 讲解日期 Covered: 2026-11-29
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1MT1LzXESV)
+- 视频 Videos: [YouTube 中文](https://youtu.be/TMixPVP8wT4) · [YouTube English](https://youtu.be/6P635wS0YWE) · [B站](https://www.bilibili.com/video/BV1MT1LzXESV)
 
 ## 中文讲解
 

@@ -6,7 +6,7 @@
 - 单位 Affiliation: 中国科学院自动化研究所
 - 方向 Direction: NLP
 - 讲解日期 Covered: 2026-12-02
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1ir1kz5E7W)
+- 视频 Videos: [YouTube 中文](https://youtu.be/SDnBYHsGHfE) · [YouTube English](https://youtu.be/6L6KsFJV2TE) · [B站](https://www.bilibili.com/video/BV1ir1kz5E7W)
 
 ## 中文讲解
 

@@ -6,7 +6,7 @@
 - 单位 Affiliation: GigaAI、清华大学
 - 方向 Direction: 具身智能 / Embodied AI
 - 讲解日期 Covered: 2026-12-08
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1PVCczvEzt)
+- 视频 Videos: [YouTube 中文](https://youtu.be/Tv6xbR7OxIg) · [YouTube English](https://youtu.be/ygc3uZCeLzo) · [B站](https://www.bilibili.com/video/BV1PVCczvEzt)
 
 ## 中文讲解
 

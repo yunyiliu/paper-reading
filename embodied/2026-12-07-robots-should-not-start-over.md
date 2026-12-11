@@ -6,7 +6,7 @@
 - 单位 Affiliation: 南京大学、蚂蚁集团等
 - 方向 Direction: 具身智能 / Embodied AI
 - 讲解日期 Covered: 2026-12-07
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1aqkSzJEiU)
+- 视频 Videos: [YouTube 中文](https://youtu.be/iQMlyRbEN2I) · [YouTube English](https://youtu.be/4t6uhY6OxEY) · [B站](https://www.bilibili.com/video/BV1aqkSzJEiU)
 
 ## 中文讲解
 

@@ -6,7 +6,7 @@
 - 单位 Affiliation: 伊利诺伊大学厄巴纳-香槟分校 等
 - 方向 Direction: Agent
 - 讲解日期 Covered: 2026-12-07
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV19akSzXEiK)
+- 视频 Videos: [YouTube 中文](https://youtu.be/xHefiZOjf6Q) · [YouTube English](https://youtu.be/xeG3EV91k2g) · [B站](https://www.bilibili.com/video/BV19akSzXEiK)
 
 ## 中文讲解
 

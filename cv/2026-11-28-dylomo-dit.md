@@ -6,7 +6,7 @@
 - 单位 Affiliation: Lernie Li 等（论文未列单位）
 - 方向 Direction: CV
 - 讲解日期 Covered: 2026-11-28
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV19A1MzGEEW)
+- 视频 Videos: [YouTube 中文](https://youtu.be/Fa2Ywtq0s9o) · [YouTube English](https://youtu.be/Agxed1bMLEk) · [B站](https://www.bilibili.com/video/BV19A1MzGEEW)
 
 ## 中文讲解
 

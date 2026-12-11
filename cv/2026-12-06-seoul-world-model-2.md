@@ -6,7 +6,7 @@
 - 单位 Affiliation: KAIST、NAVER AI Lab、NAVER LABS、首尔大学
 - 方向 Direction: CV
 - 讲解日期 Covered: 2026-12-06
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1ahCMzKEBc)
+- 视频 Videos: [YouTube 中文](https://youtu.be/eUmIZhQbBbw) · [YouTube English](https://youtu.be/ICR1199Mgyk) · [B站](https://www.bilibili.com/video/BV1ahCMzKEBc)
 
 ## 中文讲解
 

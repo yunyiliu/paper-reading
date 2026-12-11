@@ -6,7 +6,7 @@
 - 单位 Affiliation: 新加坡国立大学 · A*STAR CFAR · 商汤 · 香港浸会大学
 - 方向 Direction: Agent
 - 讲解日期 Covered: 2026-11-27
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1Zm1xzNEtL)
+- 视频 Videos: [YouTube 中文](https://youtu.be/kiwwhodOcsY) · [B站](https://www.bilibili.com/video/BV1Zm1xzNEtL)
 
 ## 中文讲解
 

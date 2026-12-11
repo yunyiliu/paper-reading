@@ -6,7 +6,7 @@
 - 单位 Affiliation: Google 等
 - 方向 Direction: 具身智能 / Embodied AI
 - 讲解日期 Covered: 2026-12-05
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV11FkezbErY)
+- 视频 Videos: [YouTube 中文](https://youtu.be/Lz_FqgPbcN4) · [YouTube English](https://youtu.be/ZbCuL2Oz1VE) · [B站](https://www.bilibili.com/video/BV11FkezbErY)
 
 ## 中文讲解
 

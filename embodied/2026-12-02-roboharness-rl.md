@@ -6,7 +6,7 @@
 - 单位 Affiliation: 浙江大学
 - 方向 Direction: 具身智能 / Embodied AI
 - 讲解日期 Covered: 2026-12-02
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1qz1kz1EUm)
+- 视频 Videos: [YouTube 中文](https://youtu.be/50CPoXKzaSs) · [YouTube English](https://youtu.be/wYo4INoF6zQ) · [B站](https://www.bilibili.com/video/BV1qz1kz1EUm)
 
 ## 中文讲解
 

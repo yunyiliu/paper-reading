@@ -6,7 +6,7 @@
 - 单位 Affiliation: 香港城市大学 · 腾讯视频 · Magic Light
 - 方向 Direction: CV
 - 讲解日期 Covered: 2026-12-07
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1eakSzXEWA)
+- 视频 Videos: [YouTube 中文](https://youtu.be/dCG-qS5C3R0) · [YouTube English](https://youtu.be/bgirj8R3xK0) · [B站](https://www.bilibili.com/video/BV1eakSzXEWA)
 
 ## 中文讲解
 

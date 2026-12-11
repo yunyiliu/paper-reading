@@ -6,7 +6,7 @@
 - 单位 Affiliation: 英伟达、密歇根大学、普渡大学、KAIST
 - 方向 Direction: CV
 - 讲解日期 Covered: 2026-12-05
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV12FkezbEci)
+- 视频 Videos: [YouTube 中文](https://youtu.be/hnLDqCIw_ic) · [YouTube English](https://youtu.be/k1UzVT0m4eQ) · [B站](https://www.bilibili.com/video/BV12FkezbEci)
 
 ## 中文讲解
 

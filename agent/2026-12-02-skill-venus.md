@@ -6,7 +6,7 @@
 - 单位 Affiliation: 蚂蚁集团
 - 方向 Direction: Agent
 - 讲解日期 Covered: 2026-12-02
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1Rr1kzGE1N)
+- 视频 Videos: [YouTube 中文](https://youtu.be/cM3C8yZBzpI) · [YouTube English](https://youtu.be/MQ4tZ_8TZKc) · [B站](https://www.bilibili.com/video/BV1Rr1kzGE1N)
 
 ## 中文讲解
 

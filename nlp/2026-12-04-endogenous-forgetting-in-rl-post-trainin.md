@@ -6,7 +6,7 @@
 - 单位 Affiliation: 纽约大学 · 微软纽约研究院
 - 方向 Direction: NLP
 - 讲解日期 Covered: 2026-12-04
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1qPkxz9EMN)
+- 视频 Videos: [YouTube 中文](https://youtu.be/pG84yPmyinI) · [YouTube English](https://youtu.be/m1yJyf8vOVs) · [B站](https://www.bilibili.com/video/BV1qPkxz9EMN)
 
 ## 中文讲解
 

@@ -6,7 +6,7 @@
 - 单位 Affiliation: 华中科技大学 · 萨莱诺大学
 - 方向 Direction: CV
 - 讲解日期 Covered: 2026-12-01
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1YV1vznEHd)
+- 视频 Videos: [YouTube 中文](https://youtu.be/2jWQb0e3mlA) · [YouTube English](https://youtu.be/cBpoCuC47pY) · [B站](https://www.bilibili.com/video/BV1YV1vznEHd)
 
 ## 中文讲解
 

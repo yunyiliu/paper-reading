@@ -6,7 +6,7 @@
 - 单位 Affiliation: 上海人工智能实验室、上海交通大学等
 - 方向 Direction: NLP
 - 讲解日期 Covered: 2026-11-28
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV1YA1MzGEfX)
+- 视频 Videos: [YouTube 中文](https://youtu.be/ARs9S9CZNz4) · [YouTube English](https://youtu.be/fzLlz2RX28Q) · [B站](https://www.bilibili.com/video/BV1YA1MzGEfX)
 
 ## 中文讲解
 

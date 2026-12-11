@@ -6,7 +6,7 @@
 - 单位 Affiliation: NVIDIA（英伟达）
 - 方向 Direction: Agent
 - 讲解日期 Covered: 2026-11-28
-- 视频 Videos: [B站](https://www.bilibili.com/video/BV19A1MzGEob)
+- 视频 Videos: [YouTube 中文](https://youtu.be/j_3FYL8BK9Q) · [YouTube English](https://youtu.be/DRtziU24rTo) · [B站](https://www.bilibili.com/video/BV19A1MzGEob)
 
 ## 中文讲解
 
