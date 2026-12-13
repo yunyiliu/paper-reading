@@ -10,6 +10,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-12 | [Action Decision Models for Computer Use](agent/2026-12-12-action-decision-models-for-computer-use.md) | 训练时偷看后果部署时直接挑动作 | — |
 | 2026-12-10 | [nanolize Code with Agents](agent/2026-12-10-nanolize-code-with-agents.md) | 代码瘦身四成多测试全部通过 | [YouTube 中文](https://youtu.be/dIEGOwiCXMo) · [YouTube English](https://youtu.be/tTzzAdvUXqc) · [B站](https://www.bilibili.com/video/BV1seCszuEXp) |
 | 2026-12-09 | [VerticalExploit: Will Agents Exploit to Finish the Job?](agent/2026-12-09-verticalexploit.md) | 被权限挡住后Agent会钻漏洞 | [YouTube 中文](https://youtu.be/8osv_XD1nGA) · [YouTube English](https://youtu.be/BvHZq_FpnUo) · [B站](https://www.bilibili.com/video/BV1v3CizXEzb) |
 | 2026-12-08 | [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](agent/2026-12-08-orgworld.md) | AI能独自上一天班吗最好的只过七成 | [YouTube 中文](https://youtu.be/FqUTjw7Vtrg) · [YouTube English](https://youtu.be/MqGHzLpGj7U) · [B站](https://www.bilibili.com/video/BV1ALCczPEMB) |
@@ -69,6 +70,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-12 | [CausalViT: A Native Causal Vision Encoder at Million-Token Scale](cv/2026-12-12-causalvit.md) | 边看边记的视觉编码器 | — |
 | 2026-12-10 | [Code Any Shape: Feedforward 3D Program Generation from a Single Image](cv/2026-12-10-code-any-shape.md) | 看一张图直接写出3D程序 | [YouTube 中文](https://youtu.be/u-DkgLzheJ8) · [YouTube English](https://youtu.be/m4l5bt4hWpg) · [B站](https://www.bilibili.com/video/BV11eCszMEqo) |
 | 2026-12-09 | [ManyUp: Multi-View Any Feature Upsampling](cv/2026-12-09-manyup.md) | 让2D特征看懂3D世界 | [YouTube 中文](https://youtu.be/0LxrC_mXtqQ) · [YouTube English](https://youtu.be/BXBDb7DAdY8) · [B站](https://www.bilibili.com/video/BV1i3CizXEzW) |
 | 2026-12-08 | [PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game](cv/2026-12-08-pok-world.md) | AI画的游戏能记住两小时吗 | [YouTube 中文](https://youtu.be/omM4ETETR4Y) · [YouTube English](https://youtu.be/My0XGfePveM) · [B站](https://www.bilibili.com/video/BV1AVCczvE5w) |

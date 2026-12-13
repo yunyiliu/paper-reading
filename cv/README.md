@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-12 | [CausalViT: A Native Causal Vision Encoder at Million-Token Scale](2026-12-12-causalvit.md) | 边看边记的视觉编码器 | — |
 | 2026-12-10 | [Code Any Shape: Feedforward 3D Program Generation from a Single Image](2026-12-10-code-any-shape.md) | 看一张图直接写出3D程序 | [YouTube 中文](https://youtu.be/u-DkgLzheJ8) · [YouTube English](https://youtu.be/m4l5bt4hWpg) · [B站](https://www.bilibili.com/video/BV11eCszMEqo) |
 | 2026-12-09 | [ManyUp: Multi-View Any Feature Upsampling](2026-12-09-manyup.md) | 让2D特征看懂3D世界 | [YouTube 中文](https://youtu.be/0LxrC_mXtqQ) · [YouTube English](https://youtu.be/BXBDb7DAdY8) · [B站](https://www.bilibili.com/video/BV1i3CizXEzW) |
 | 2026-12-08 | [PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game](2026-12-08-pok-world.md) | AI画的游戏能记住两小时吗 | [YouTube 中文](https://youtu.be/omM4ETETR4Y) · [YouTube English](https://youtu.be/My0XGfePveM) · [B站](https://www.bilibili.com/video/BV1AVCczvE5w) |

@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-12 | [Action Decision Models for Computer Use](2026-12-12-action-decision-models-for-computer-use.md) | 训练时偷看后果部署时直接挑动作 | — |
 | 2026-12-10 | [nanolize Code with Agents](2026-12-10-nanolize-code-with-agents.md) | 代码瘦身四成多测试全部通过 | [YouTube 中文](https://youtu.be/dIEGOwiCXMo) · [YouTube English](https://youtu.be/tTzzAdvUXqc) · [B站](https://www.bilibili.com/video/BV1seCszuEXp) |
 | 2026-12-09 | [VerticalExploit: Will Agents Exploit to Finish the Job?](2026-12-09-verticalexploit.md) | 被权限挡住后Agent会钻漏洞 | [YouTube 中文](https://youtu.be/8osv_XD1nGA) · [YouTube English](https://youtu.be/BvHZq_FpnUo) · [B站](https://www.bilibili.com/video/BV1v3CizXEzb) |
 | 2026-12-08 | [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](2026-12-08-orgworld.md) | AI能独自上一天班吗最好的只过七成 | [YouTube 中文](https://youtu.be/FqUTjw7Vtrg) · [YouTube English](https://youtu.be/MqGHzLpGj7U) · [B站](https://www.bilibili.com/video/BV1ALCczPEMB) |
