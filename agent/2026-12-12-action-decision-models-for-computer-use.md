@@ -6,7 +6,7 @@
 - 单位 Affiliation: 华盛顿大学等
 - 方向 Direction: Agent
 - 讲解日期 Covered: 2026-12-12
-- 视频 Videos: —
+- 视频 Videos: [B站](https://www.bilibili.com/video/BV1tDCUz1Ejk)
 
 ## 中文讲解
 
