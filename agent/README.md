@@ -2,6 +2,8 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-16 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](2026-12-16-openphysics-bench.md) | AI Agent做物理研究30道题超越已有结果 | [YouTube 中文](https://youtu.be/vmBFzgdk5Q4) · [YouTube English](https://youtu.be/35RCTzrnNN0) · [B站](https://www.bilibili.com/video/BV1EpmUzBEc5) |
+| 2026-12-13 | [Can Coding Agents Build Search Engines?](2026-12-13-can-coding-agents-build-search-engines.md) | 让 Agent 搭一个搜索引擎 | — |
 | 2026-12-12 | [Action Decision Models for Computer Use](2026-12-12-action-decision-models-for-computer-use.md) | 训练时偷看后果部署时直接挑动作 | [B站](https://www.bilibili.com/video/BV1tDCUz1Ejk) |
 | 2026-12-10 | [nanolize Code with Agents](2026-12-10-nanolize-code-with-agents.md) | 代码瘦身四成多测试全部通过 | [YouTube 中文](https://youtu.be/dIEGOwiCXMo) · [YouTube English](https://youtu.be/tTzzAdvUXqc) · [B站](https://www.bilibili.com/video/BV1seCszuEXp) |
 | 2026-12-09 | [VerticalExploit: Will Agents Exploit to Finish the Job?](2026-12-09-verticalexploit.md) | 被权限挡住后Agent会钻漏洞 | [YouTube 中文](https://youtu.be/8osv_XD1nGA) · [YouTube English](https://youtu.be/BvHZq_FpnUo) · [B站](https://www.bilibili.com/video/BV1v3CizXEzb) |

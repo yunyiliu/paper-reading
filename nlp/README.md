@@ -2,6 +2,8 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-16 | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](2026-12-16-thanks-for-failing.md) | 把模型的错误变成搜索方向 | [YouTube 中文](https://youtu.be/YsirSiYtikQ) · [YouTube English](https://youtu.be/3_WATD9EGFY) · [B站](https://www.bilibili.com/video/BV1BpmUzBEkj) |
+| 2026-12-13 | [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](2026-12-13-into-the-continuum.md) | 让大模型边写边改 | — |
 | 2026-12-10 | [LoopMax: Aggressive Speculative Decoding for Looped Transformers](2026-12-10-loopmax.md) | 循环大模型生成快9.9倍 | [YouTube 中文](https://youtu.be/PUdoPO6kqqU) · [YouTube English](https://youtu.be/5Y68oAEKI2A) · [B站](https://www.bilibili.com/video/BV11eCszMEia) |
 | 2026-12-09 | [Speak Early, Commit Late: An Anchor–Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](2026-12-09-speak-early-commit-late.md) | 语音AI边想边说答案晚点再给 | [YouTube 中文](https://youtu.be/YOaR9Ls-IKs) · [YouTube English](https://youtu.be/NzqqmteKWZY) · [B站](https://www.bilibili.com/video/BV1i3CizXEQo) |
 | 2026-12-08 | [The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open](2026-12-08-the-balloon-effect.md) | 禁词拦不住模型的暗中偏好 | [YouTube 中文](https://youtu.be/3uPbtmzlI-4) · [YouTube English](https://youtu.be/H9j-V7OaXB0) · [B站](https://www.bilibili.com/video/BV1WVCczvEKH) |

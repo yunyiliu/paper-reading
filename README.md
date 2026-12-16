@@ -1,6 +1,6 @@
 # Paper Reading · 每日前沿文章
 
-每天按方向精读前沿论文：Agent、CV、NLP、具身智能 / VLA。每篇都有中文讲解和英文讲解的文字版，并链接到对应视频。
+每天按方向精读前沿论文：Agent、CV、NLP、具身智能 / VLA、RSI（递归自我改进）。每篇都有中文讲解和英文讲解的文字版，并链接到对应视频。
 Frontier papers explained daily, by direction, with a Chinese and an English text walkthrough and links to the videos.
 
 - YouTube 中文：[每日前沿文章](https://www.youtube.com/@%E6%AF%8F%E6%97%A5%E5%89%8D%E6%B2%BF%E6%96%87%E7%AB%A0) · English: [Daily Frontier Papers](https://www.youtube.com/@DailyFrontierPapers)
@@ -10,6 +10,8 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-16 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](agent/2026-12-16-openphysics-bench.md) | AI Agent做物理研究30道题超越已有结果 | [YouTube 中文](https://youtu.be/vmBFzgdk5Q4) · [YouTube English](https://youtu.be/35RCTzrnNN0) · [B站](https://www.bilibili.com/video/BV1EpmUzBEc5) |
+| 2026-12-13 | [Can Coding Agents Build Search Engines?](agent/2026-12-13-can-coding-agents-build-search-engines.md) | 让 Agent 搭一个搜索引擎 | — |
 | 2026-12-12 | [Action Decision Models for Computer Use](agent/2026-12-12-action-decision-models-for-computer-use.md) | 训练时偷看后果部署时直接挑动作 | [B站](https://www.bilibili.com/video/BV1tDCUz1Ejk) |
 | 2026-12-10 | [nanolize Code with Agents](agent/2026-12-10-nanolize-code-with-agents.md) | 代码瘦身四成多测试全部通过 | [YouTube 中文](https://youtu.be/dIEGOwiCXMo) · [YouTube English](https://youtu.be/tTzzAdvUXqc) · [B站](https://www.bilibili.com/video/BV1seCszuEXp) |
 | 2026-12-09 | [VerticalExploit: Will Agents Exploit to Finish the Job?](agent/2026-12-09-verticalexploit.md) | 被权限挡住后Agent会钻漏洞 | [YouTube 中文](https://youtu.be/8osv_XD1nGA) · [YouTube English](https://youtu.be/BvHZq_FpnUo) · [B站](https://www.bilibili.com/video/BV1v3CizXEzb) |
@@ -70,6 +72,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-16 | [360°-JEPA: Latent Prediction Is All You Need](cv/2026-12-16-360-jepa.md) | 相机转歪了全景也看得懂 | [YouTube 中文](https://youtu.be/MhSznaGbv8o) · [YouTube English](https://youtu.be/pjsLC7uXfIc) · [B站](https://www.bilibili.com/video/BV1zpmUzBEmz) |
 | 2026-12-12 | [CausalViT: A Native Causal Vision Encoder at Million-Token Scale](cv/2026-12-12-causalvit.md) | 边看边记的视觉编码器 | — |
 | 2026-12-10 | [Code Any Shape: Feedforward 3D Program Generation from a Single Image](cv/2026-12-10-code-any-shape.md) | 看一张图直接写出3D程序 | [YouTube 中文](https://youtu.be/u-DkgLzheJ8) · [YouTube English](https://youtu.be/m4l5bt4hWpg) · [B站](https://www.bilibili.com/video/BV11eCszMEqo) |
 | 2026-12-09 | [ManyUp: Multi-View Any Feature Upsampling](cv/2026-12-09-manyup.md) | 让2D特征看懂3D世界 | [YouTube 中文](https://youtu.be/0LxrC_mXtqQ) · [YouTube English](https://youtu.be/BXBDb7DAdY8) · [B站](https://www.bilibili.com/video/BV1i3CizXEzW) |
@@ -129,6 +132,8 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-16 | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](nlp/2026-12-16-thanks-for-failing.md) | 把模型的错误变成搜索方向 | [YouTube 中文](https://youtu.be/YsirSiYtikQ) · [YouTube English](https://youtu.be/3_WATD9EGFY) · [B站](https://www.bilibili.com/video/BV1BpmUzBEkj) |
+| 2026-12-13 | [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](nlp/2026-12-13-into-the-continuum.md) | 让大模型边写边改 | — |
 | 2026-12-10 | [LoopMax: Aggressive Speculative Decoding for Looped Transformers](nlp/2026-12-10-loopmax.md) | 循环大模型生成快9.9倍 | [YouTube 中文](https://youtu.be/PUdoPO6kqqU) · [YouTube English](https://youtu.be/5Y68oAEKI2A) · [B站](https://www.bilibili.com/video/BV11eCszMEia) |
 | 2026-12-09 | [Speak Early, Commit Late: An Anchor–Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](nlp/2026-12-09-speak-early-commit-late.md) | 语音AI边想边说答案晚点再给 | [YouTube 中文](https://youtu.be/YOaR9Ls-IKs) · [YouTube English](https://youtu.be/NzqqmteKWZY) · [B站](https://www.bilibili.com/video/BV1i3CizXEQo) |
 | 2026-12-08 | [The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open](nlp/2026-12-08-the-balloon-effect.md) | 禁词拦不住模型的暗中偏好 | [YouTube 中文](https://youtu.be/3uPbtmzlI-4) · [YouTube English](https://youtu.be/H9j-V7OaXB0) · [B站](https://www.bilibili.com/video/BV1WVCczvEKH) |
@@ -185,6 +190,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-16 | [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](embodied/2026-12-16-from-my-robot-to-yours.md) | 机器人经验不靠权重传 | [YouTube 中文](https://youtu.be/m8VP73bxQSg) · [YouTube English](https://youtu.be/TCZ-1Xf_9tY) · [B站](https://www.bilibili.com/video/BV1BpmUzBEYm) |
 | 2026-12-10 | [DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](embodied/2026-12-10-dexwam.md) | 人类第一视角视频教会机器人灵巧手 | [YouTube 中文](https://youtu.be/yWbnrx8NFJs) · [YouTube English](https://youtu.be/JIrDsJv8VJg) · [B站](https://www.bilibili.com/video/BV11aCszzEdS) |
 | 2026-12-09 | [ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer](embodied/2026-12-09-reembody.md) | 换一台机器人示范数据照样用 | [YouTube 中文](https://youtu.be/_QBJf4g0zvU) · [YouTube English](https://youtu.be/Czx0y4kDtYQ) · [B站](https://www.bilibili.com/video/BV1d3CizXEKL) |
 | 2026-12-08 | [GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos](embodied/2026-12-08-gigaworld-policy-0-6.md) | 看人类视频学会灵巧手 | [YouTube 中文](https://youtu.be/Tv6xbR7OxIg) · [YouTube English](https://youtu.be/ygc3uZCeLzo) · [B站](https://www.bilibili.com/video/BV1PVCczvEzt) |
@@ -236,3 +242,10 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 | 2026-10-19 | [HexaShell: A Thin Harness for Exploring the Limits of VLM Agents as Robot Coding Agents](embodied/2026-10-19-hexashell.md) | 编程Agent直接操作机器人 | [YouTube 中文](https://youtu.be/InZEXRiKaHU) · [YouTube English](https://youtu.be/7A-S8Nuco60) · [B站](https://www.bilibili.com/video/BV1MRJR6XEfv) |
 | 2026-10-18 | [CoDA: Co-Evolution of Data Engines and Action Policies](embodied/2026-10-18-coda.md) | 哪里学不会就专门造题练 | [YouTube 中文](https://youtu.be/kueDmP9F0aY) · [YouTube English](https://youtu.be/NLGtaZGe-gY) · [B站](https://www.bilibili.com/video/BV1Yvn366EGX) |
 | 2026-10-17 | [VLA-Δ: Learning Physical State Transition for Vision-Language-Action Models](embodied/2026-10-17-vla.md) | 机器人先学会看懂物理变化 | [YouTube 中文](https://youtu.be/HWwQ5sVzqV4) · [YouTube English](https://youtu.be/zYXX8m2fCus) · [B站](https://www.bilibili.com/video/BV1icJe6uEG3) |
+
+## RSI
+
+| 日期 | 论文 | 一句话 | 视频 |
+|---|---|---|---|
+| 2026-12-16 | [SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis](rsi/2026-12-16-sens.md) | 4B模型自己出题九轮自我进化 | [YouTube English](https://youtu.be/c7oc3tDfB10) · [B站](https://www.bilibili.com/video/BV17ymmzvEhm) |
+| 2026-12-13 | [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](rsi/2026-12-13-rethinking-search-agents-beyond-weights.md) | 模型一点不改框架自己进化 | — |

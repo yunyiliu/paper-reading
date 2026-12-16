@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-16 | [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](2026-12-16-from-my-robot-to-yours.md) | 机器人经验不靠权重传 | [YouTube 中文](https://youtu.be/m8VP73bxQSg) · [YouTube English](https://youtu.be/TCZ-1Xf_9tY) · [B站](https://www.bilibili.com/video/BV1BpmUzBEYm) |
 | 2026-12-10 | [DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](2026-12-10-dexwam.md) | 人类第一视角视频教会机器人灵巧手 | [YouTube 中文](https://youtu.be/yWbnrx8NFJs) · [YouTube English](https://youtu.be/JIrDsJv8VJg) · [B站](https://www.bilibili.com/video/BV11aCszzEdS) |
 | 2026-12-09 | [ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer](2026-12-09-reembody.md) | 换一台机器人示范数据照样用 | [YouTube 中文](https://youtu.be/_QBJf4g0zvU) · [YouTube English](https://youtu.be/Czx0y4kDtYQ) · [B站](https://www.bilibili.com/video/BV1d3CizXEKL) |
 | 2026-12-08 | [GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos](2026-12-08-gigaworld-policy-0-6.md) | 看人类视频学会灵巧手 | [YouTube 中文](https://youtu.be/Tv6xbR7OxIg) · [YouTube English](https://youtu.be/ygc3uZCeLzo) · [B站](https://www.bilibili.com/video/BV1PVCczvEzt) |
