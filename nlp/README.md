@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-17 | [NexTron: Next-Generation Training Engine for Frontier Models](2026-12-17-nextron.md) | 训练大模型不再被显存卡住 | [YouTube 中文](https://youtu.be/JQe05dHhJJk) · [YouTube English](https://youtu.be/lMH-aIrMtdc) · [B站](https://www.bilibili.com/video/BV1iPmozXEFg) |
 | 2026-12-16 | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](2026-12-16-thanks-for-failing.md) | 把模型的错误变成搜索方向 | [YouTube 中文](https://youtu.be/YsirSiYtikQ) · [YouTube English](https://youtu.be/3_WATD9EGFY) · [B站](https://www.bilibili.com/video/BV1BpmUzBEkj) |
 | 2026-12-13 | [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](2026-12-13-into-the-continuum.md) | 让大模型边写边改 | — |
 | 2026-12-10 | [LoopMax: Aggressive Speculative Decoding for Looped Transformers](2026-12-10-loopmax.md) | 循环大模型生成快9.9倍 | [YouTube 中文](https://youtu.be/PUdoPO6kqqU) · [YouTube English](https://youtu.be/5Y68oAEKI2A) · [B站](https://www.bilibili.com/video/BV11eCszMEia) |

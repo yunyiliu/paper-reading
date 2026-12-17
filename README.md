@@ -10,6 +10,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-17 | [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](agent/2026-12-17-artrl.md) | 训练题目边练边改写 | [YouTube 中文](https://youtu.be/gi-LoED9ByA) · [YouTube English](https://youtu.be/5L6sMKQKkX0) · [B站](https://www.bilibili.com/video/BV1RPmozXEj6) |
 | 2026-12-16 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](agent/2026-12-16-openphysics-bench.md) | AI Agent做物理研究30道题超越已有结果 | [YouTube 中文](https://youtu.be/vmBFzgdk5Q4) · [YouTube English](https://youtu.be/35RCTzrnNN0) · [B站](https://www.bilibili.com/video/BV1EpmUzBEc5) |
 | 2026-12-13 | [Can Coding Agents Build Search Engines?](agent/2026-12-13-can-coding-agents-build-search-engines.md) | 让 Agent 搭一个搜索引擎 | — |
 | 2026-12-12 | [Action Decision Models for Computer Use](agent/2026-12-12-action-decision-models-for-computer-use.md) | 训练时偷看后果部署时直接挑动作 | [B站](https://www.bilibili.com/video/BV1tDCUz1Ejk) |
@@ -72,6 +73,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-17 | [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](cv/2026-12-17-just-in-time-worlds.md) | 你走到哪里世界长到哪里 | [YouTube 中文](https://youtu.be/6evhv750jsE) · [YouTube English](https://youtu.be/jMp1ox0eZ3o) · [B站](https://www.bilibili.com/video/BV1ePmozXEjx) |
 | 2026-12-16 | [360°-JEPA: Latent Prediction Is All You Need](cv/2026-12-16-360-jepa.md) | 相机转歪了全景也看得懂 | [YouTube 中文](https://youtu.be/MhSznaGbv8o) · [YouTube English](https://youtu.be/pjsLC7uXfIc) · [B站](https://www.bilibili.com/video/BV1zpmUzBEmz) |
 | 2026-12-12 | [CausalViT: A Native Causal Vision Encoder at Million-Token Scale](cv/2026-12-12-causalvit.md) | 边看边记的视觉编码器 | — |
 | 2026-12-10 | [Code Any Shape: Feedforward 3D Program Generation from a Single Image](cv/2026-12-10-code-any-shape.md) | 看一张图直接写出3D程序 | [YouTube 中文](https://youtu.be/u-DkgLzheJ8) · [YouTube English](https://youtu.be/m4l5bt4hWpg) · [B站](https://www.bilibili.com/video/BV11eCszMEqo) |
@@ -132,6 +134,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-17 | [NexTron: Next-Generation Training Engine for Frontier Models](nlp/2026-12-17-nextron.md) | 训练大模型不再被显存卡住 | [YouTube 中文](https://youtu.be/JQe05dHhJJk) · [YouTube English](https://youtu.be/lMH-aIrMtdc) · [B站](https://www.bilibili.com/video/BV1iPmozXEFg) |
 | 2026-12-16 | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](nlp/2026-12-16-thanks-for-failing.md) | 把模型的错误变成搜索方向 | [YouTube 中文](https://youtu.be/YsirSiYtikQ) · [YouTube English](https://youtu.be/3_WATD9EGFY) · [B站](https://www.bilibili.com/video/BV1BpmUzBEkj) |
 | 2026-12-13 | [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](nlp/2026-12-13-into-the-continuum.md) | 让大模型边写边改 | — |
 | 2026-12-10 | [LoopMax: Aggressive Speculative Decoding for Looped Transformers](nlp/2026-12-10-loopmax.md) | 循环大模型生成快9.9倍 | [YouTube 中文](https://youtu.be/PUdoPO6kqqU) · [YouTube English](https://youtu.be/5Y68oAEKI2A) · [B站](https://www.bilibili.com/video/BV11eCszMEia) |
@@ -190,6 +193,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-17 | [Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](embodied/2026-12-17-touch-in-the-loop.md) | 触觉不只纠错还改下一步 | [YouTube 中文](https://youtu.be/Ir43zbcocho) · [YouTube English](https://youtu.be/LZCdaef_cXc) · [B站](https://www.bilibili.com/video/BV1LPmoz9EXo) |
 | 2026-12-16 | [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](embodied/2026-12-16-from-my-robot-to-yours.md) | 机器人经验不靠权重传 | [YouTube 中文](https://youtu.be/m8VP73bxQSg) · [YouTube English](https://youtu.be/TCZ-1Xf_9tY) · [B站](https://www.bilibili.com/video/BV1BpmUzBEYm) |
 | 2026-12-10 | [DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](embodied/2026-12-10-dexwam.md) | 人类第一视角视频教会机器人灵巧手 | [YouTube 中文](https://youtu.be/yWbnrx8NFJs) · [YouTube English](https://youtu.be/JIrDsJv8VJg) · [B站](https://www.bilibili.com/video/BV11aCszzEdS) |
 | 2026-12-09 | [ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer](embodied/2026-12-09-reembody.md) | 换一台机器人示范数据照样用 | [YouTube 中文](https://youtu.be/_QBJf4g0zvU) · [YouTube English](https://youtu.be/Czx0y4kDtYQ) · [B站](https://www.bilibili.com/video/BV1d3CizXEKL) |
@@ -247,5 +251,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
-| 2026-12-16 | [SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis](rsi/2026-12-16-sens.md) | 4B模型自己出题九轮自我进化 | [YouTube English](https://youtu.be/c7oc3tDfB10) · [B站](https://www.bilibili.com/video/BV17ymmzvEhm) |
+| 2026-12-17 | [Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation](rsi/2026-12-17-sage-evolve.md) | 自我进化能否持续更看评测 | [YouTube 中文](https://youtu.be/KaYPKXHmPb4) · [YouTube English](https://youtu.be/geWNfF00W8g) · [B站](https://www.bilibili.com/video/BV1dAmozWECo) |
+| 2026-12-16 | [SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis](rsi/2026-12-16-sens.md) | 4B模型自己出题九轮自我进化 | [YouTube 中文](https://youtu.be/N55MMMfmdxg) · [YouTube English](https://youtu.be/c7oc3tDfB10) · [B站](https://www.bilibili.com/video/BV17ymmzvEhm) |
+| 2026-12-15 | [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](rsi/2026-12-15-rsi-compass.md) | AI能不能越改越强 | [YouTube 中文](https://youtu.be/kg0fgXXjs1M) · [YouTube English](https://youtu.be/MilVWjoqVac) · [B站](https://www.bilibili.com/video/BV1UMmDzdEA4) |
 | 2026-12-13 | [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](rsi/2026-12-13-rethinking-search-agents-beyond-weights.md) | 模型一点不改框架自己进化 | — |

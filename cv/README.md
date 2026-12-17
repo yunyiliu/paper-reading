@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-17 | [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](2026-12-17-just-in-time-worlds.md) | 你走到哪里世界长到哪里 | [YouTube 中文](https://youtu.be/6evhv750jsE) · [YouTube English](https://youtu.be/jMp1ox0eZ3o) · [B站](https://www.bilibili.com/video/BV1ePmozXEjx) |
 | 2026-12-16 | [360°-JEPA: Latent Prediction Is All You Need](2026-12-16-360-jepa.md) | 相机转歪了全景也看得懂 | [YouTube 中文](https://youtu.be/MhSznaGbv8o) · [YouTube English](https://youtu.be/pjsLC7uXfIc) · [B站](https://www.bilibili.com/video/BV1zpmUzBEmz) |
 | 2026-12-12 | [CausalViT: A Native Causal Vision Encoder at Million-Token Scale](2026-12-12-causalvit.md) | 边看边记的视觉编码器 | — |
 | 2026-12-10 | [Code Any Shape: Feedforward 3D Program Generation from a Single Image](2026-12-10-code-any-shape.md) | 看一张图直接写出3D程序 | [YouTube 中文](https://youtu.be/u-DkgLzheJ8) · [YouTube English](https://youtu.be/m4l5bt4hWpg) · [B站](https://www.bilibili.com/video/BV11eCszMEqo) |

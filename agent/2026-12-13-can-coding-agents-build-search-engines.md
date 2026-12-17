@@ -6,7 +6,7 @@
 - 单位 Affiliation: 中国科学技术大学 · 北京智源人工智能研究院 · 斯坦福大学等
 - 方向 Direction: Agent
 - 讲解日期 Covered: 2026-12-13
-- 视频 Videos: —
+- 视频 Videos: B站（审核中）
 
 ## 中文讲解
 

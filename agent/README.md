@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-17 | [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](2026-12-17-artrl.md) | 训练题目边练边改写 | [YouTube 中文](https://youtu.be/gi-LoED9ByA) · [YouTube English](https://youtu.be/5L6sMKQKkX0) · [B站](https://www.bilibili.com/video/BV1RPmozXEj6) |
 | 2026-12-16 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](2026-12-16-openphysics-bench.md) | AI Agent做物理研究30道题超越已有结果 | [YouTube 中文](https://youtu.be/vmBFzgdk5Q4) · [YouTube English](https://youtu.be/35RCTzrnNN0) · [B站](https://www.bilibili.com/video/BV1EpmUzBEc5) |
 | 2026-12-13 | [Can Coding Agents Build Search Engines?](2026-12-13-can-coding-agents-build-search-engines.md) | 让 Agent 搭一个搜索引擎 | — |
 | 2026-12-12 | [Action Decision Models for Computer Use](2026-12-12-action-decision-models-for-computer-use.md) | 训练时偷看后果部署时直接挑动作 | [B站](https://www.bilibili.com/video/BV1tDCUz1Ejk) |

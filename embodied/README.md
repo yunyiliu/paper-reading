@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-17 | [Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](2026-12-17-touch-in-the-loop.md) | 触觉不只纠错还改下一步 | [YouTube 中文](https://youtu.be/Ir43zbcocho) · [YouTube English](https://youtu.be/LZCdaef_cXc) · [B站](https://www.bilibili.com/video/BV1LPmoz9EXo) |
 | 2026-12-16 | [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](2026-12-16-from-my-robot-to-yours.md) | 机器人经验不靠权重传 | [YouTube 中文](https://youtu.be/m8VP73bxQSg) · [YouTube English](https://youtu.be/TCZ-1Xf_9tY) · [B站](https://www.bilibili.com/video/BV1BpmUzBEYm) |
 | 2026-12-10 | [DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](2026-12-10-dexwam.md) | 人类第一视角视频教会机器人灵巧手 | [YouTube 中文](https://youtu.be/yWbnrx8NFJs) · [YouTube English](https://youtu.be/JIrDsJv8VJg) · [B站](https://www.bilibili.com/video/BV11aCszzEdS) |
 | 2026-12-09 | [ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer](2026-12-09-reembody.md) | 换一台机器人示范数据照样用 | [YouTube 中文](https://youtu.be/_QBJf4g0zvU) · [YouTube English](https://youtu.be/Czx0y4kDtYQ) · [B站](https://www.bilibili.com/video/BV1d3CizXEKL) |
