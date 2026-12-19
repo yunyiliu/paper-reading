@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-19 | [BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](2026-12-19-boxbox.md) | Agent中途进站自己改装备 | [YouTube 中文](https://youtu.be/9gUfB2rh0ZA) · [YouTube English](https://youtu.be/JiljVIWb6iI) |
 | 2026-12-18 | [More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows](2026-12-18-more-agents-more-echo.md) | Agent越多反而越错 | [YouTube 中文](https://youtu.be/bBtg-xfWEOQ) · [YouTube English](https://youtu.be/xAWtWGUOlUQ) · [B站](https://www.bilibili.com/video/BV1TcUazkERQ) |
 | 2026-12-17 | [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](2026-12-17-artrl.md) | 训练题目边练边改写 | [YouTube 中文](https://youtu.be/gi-LoED9ByA) · [YouTube English](https://youtu.be/5L6sMKQKkX0) · [B站](https://www.bilibili.com/video/BV1RPmozXEj6) |
 | 2026-12-16 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](2026-12-16-openphysics-bench.md) | AI Agent做物理研究30道题超越已有结果 | [YouTube 中文](https://youtu.be/vmBFzgdk5Q4) · [YouTube English](https://youtu.be/35RCTzrnNN0) · [B站](https://www.bilibili.com/video/BV1EpmUzBEc5) |

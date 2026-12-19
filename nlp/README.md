@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-19 | [REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling](2026-12-19-reinforce-k.md) | 十行代码稳住异步RL | [YouTube 中文](https://youtu.be/ZhD-_L8lkmY) · [YouTube English](https://youtu.be/FZiISkHt3iI) · [B站](https://www.bilibili.com/video/BV1moULzFEY4) |
 | 2026-12-18 | [Implicit Neural Tokenizers](2026-12-18-implicit-neural-tokenizers.md) | 分词器也能跟模型一起学 | [YouTube 中文](https://youtu.be/fKRuA-5IaDs) · [YouTube English](https://youtu.be/JoJoAgaXEfA) · [B站](https://www.bilibili.com/video/BV1bcUazkEDW) |
 | 2026-12-17 | [NexTron: Next-Generation Training Engine for Frontier Models](2026-12-17-nextron.md) | 训练大模型不再被显存卡住 | [YouTube 中文](https://youtu.be/JQe05dHhJJk) · [YouTube English](https://youtu.be/lMH-aIrMtdc) · [B站](https://www.bilibili.com/video/BV1iPmozXEFg) |
 | 2026-12-16 | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](2026-12-16-thanks-for-failing.md) | 把模型的错误变成搜索方向 | [YouTube 中文](https://youtu.be/YsirSiYtikQ) · [YouTube English](https://youtu.be/3_WATD9EGFY) · [B站](https://www.bilibili.com/video/BV1BpmUzBEkj) |
