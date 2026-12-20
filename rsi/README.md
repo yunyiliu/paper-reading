@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-20 | [ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree](2026-12-20-arise.md) | 动手之前先排练一遍 | [YouTube 中文](https://youtu.be/NSQDfnQ-tAM) · [YouTube English](https://youtu.be/GMgjsGpmPwI) · [B站](https://www.bilibili.com/video/BV1wrUWzVEKQ) |
 | 2026-12-19 | [Recurva: Explicit Recursive Self-Improvement via Nested Loops](2026-12-19-recurva.md) | 分数上涨不等于递归 | [YouTube 中文](https://youtu.be/A7rwDD4EfiU) · [YouTube English](https://youtu.be/0jmtIiIDkgI) · [B站](https://www.bilibili.com/video/BV12RULzhEdq) |
 | 2026-12-18 | [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](2026-12-18-roversi.md) | 反馈有错Agent还能自我改进吗 | [YouTube 中文](https://youtu.be/gDYXFi5qHvo) · [YouTube English](https://youtu.be/mYaPcW5rwZk) · [B站](https://www.bilibili.com/video/BV1McUazkEjJ) |
 | 2026-12-17 | [Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation](2026-12-17-sage-evolve.md) | 自我进化能否持续更看评测 | [YouTube 中文](https://youtu.be/KaYPKXHmPb4) · [YouTube English](https://youtu.be/geWNfF00W8g) · [B站](https://www.bilibili.com/video/BV1dAmozWECo) |

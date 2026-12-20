@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-20 | [A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth](2026-12-20-a-fusion-of-minds.md) | 专家的本事藏在中间层 | [YouTube 中文](https://youtu.be/OZj8Si1mp_Q) · [YouTube English](https://youtu.be/U6dvhpcEByg) · [B站](https://www.bilibili.com/video/BV1crUWzVECX) |
 | 2026-12-19 | [REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling](2026-12-19-reinforce-k.md) | 十行代码稳住异步RL | [YouTube 中文](https://youtu.be/ZhD-_L8lkmY) · [YouTube English](https://youtu.be/FZiISkHt3iI) · [B站](https://www.bilibili.com/video/BV1moULzFEY4) |
 | 2026-12-18 | [Implicit Neural Tokenizers](2026-12-18-implicit-neural-tokenizers.md) | 分词器也能跟模型一起学 | [YouTube 中文](https://youtu.be/fKRuA-5IaDs) · [YouTube English](https://youtu.be/JoJoAgaXEfA) · [B站](https://www.bilibili.com/video/BV1bcUazkEDW) |
 | 2026-12-17 | [NexTron: Next-Generation Training Engine for Frontier Models](2026-12-17-nextron.md) | 训练大模型不再被显存卡住 | [YouTube 中文](https://youtu.be/JQe05dHhJJk) · [YouTube English](https://youtu.be/lMH-aIrMtdc) · [B站](https://www.bilibili.com/video/BV1iPmozXEFg) |
