@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-21 | [Delta3R: Delta Memory for Streaming 3D Reconstruction](2026-12-21-delta3r.md) | 视频再长显存也不涨 | [YouTube 中文](https://youtu.be/7-tPgqXygJk) · [YouTube English](https://youtu.be/T9cWTSqCoPg) · [B站](https://www.bilibili.com/video/BV1uXScz8E9j) |
 | 2026-12-20 | [SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](2026-12-20-scenecompiler.md) | 只建问题要的场景空间题更准更省 | [YouTube 中文](https://youtu.be/tPIF5Q3YwxE) · [YouTube English](https://youtu.be/Q7Ro7p45ob8) · [B站](https://www.bilibili.com/video/BV1HrUWzVE2b) |
 | 2026-12-19 | [RoboForcing: Streaming Action-Conditioned World Models across Embodiments](2026-12-19-roboforcing.md) | 人和机器人共用一个世界模型 | [YouTube 中文](https://youtu.be/S4rDhZriPhA) · [YouTube English](https://youtu.be/HQ81_5tgWHQ) · [B站](https://www.bilibili.com/video/BV14oULzFEfz) |
 | 2026-12-18 | [Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](2026-12-18-harmonizing-past-and-present.md) | 过去写成文字眼前留给画面 | [YouTube 中文](https://youtu.be/SNJDXlc6afQ) · [YouTube English](https://youtu.be/53f4NTiF5NM) · [B站](https://www.bilibili.com/video/BV1McUazkEai) |

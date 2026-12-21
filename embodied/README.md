@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-21 | [Native-RUA: Learning to Use Robots Beyond Action Policies](2026-12-21-native-rua.md) | 不吐动作写代码操控机器人 | [YouTube 中文](https://youtu.be/WOMS82S8qZU) · [YouTube English](https://youtu.be/Oz1tCiNtF7Y) · [B站](https://www.bilibili.com/video/BV1gXScz8EJs) |
 | 2026-12-20 | [ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models](2026-12-20-actalign.md) | 机器人换个视角为什么就不会了 | [YouTube 中文](https://youtu.be/n4YGVSy0KiE) · [YouTube English](https://youtu.be/lFCLyMFDAPE) · [B站](https://www.bilibili.com/video/BV1rrUWzGELa) |
 | 2026-12-19 | [DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](2026-12-19-directact.md) | 机器人动作不用再去噪 | [YouTube 中文](https://youtu.be/iqVWB1XzYIo) · [YouTube English](https://youtu.be/8tcydB0NXRo) · [B站](https://www.bilibili.com/video/BV1xoULzFEqA) |
 | 2026-12-18 | [PEAR-Go: Learning to Use Robots Efficiently](2026-12-18-pear-go.md) | 训练机器人Agent成本砍掉八成 | [YouTube 中文](https://youtu.be/ZYNIcDfJuf4) · [YouTube English](https://youtu.be/BwZfrWHTccQ) · [B站](https://www.bilibili.com/video/BV1bcUazkET9) |
