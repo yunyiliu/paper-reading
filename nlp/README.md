@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-22 | [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](2026-12-22-can-weight-space-programming-replace-grp.md) | Agent直接改权重其实只修了格式 | [YouTube 中文](https://youtu.be/lrwHwiUfTPU) · [YouTube English](https://youtu.be/YA0jUsSdsU0) · [B站](https://www.bilibili.com/video/BV1VQUkzEExP) |
 | 2026-12-21 | [Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training](2026-12-21-web2longtraj.md) | 不搭环境从网页挖轨迹 | [YouTube 中文](https://youtu.be/5-CeJ-XxSD8) · [YouTube English](https://youtu.be/RfBRV6JUuRw) · [B站](https://www.bilibili.com/video/BV18XScz8Ejw) |
 | 2026-12-20 | [A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth](2026-12-20-a-fusion-of-minds.md) | 专家的本事藏在中间层 | [YouTube 中文](https://youtu.be/OZj8Si1mp_Q) · [YouTube English](https://youtu.be/U6dvhpcEByg) · [B站](https://www.bilibili.com/video/BV1crUWzVECX) |
 | 2026-12-19 | [REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling](2026-12-19-reinforce-k.md) | 十行代码稳住异步RL | [YouTube 中文](https://youtu.be/ZhD-_L8lkmY) · [YouTube English](https://youtu.be/FZiISkHt3iI) · [B站](https://www.bilibili.com/video/BV1moULzFEY4) |

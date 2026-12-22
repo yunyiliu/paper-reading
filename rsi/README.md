@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-22 | [From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses](2026-12-22-from-failures-to-evolution.md) | 模型不动Agent自己变强 | [YouTube 中文](https://youtu.be/4eHe6pXpzXA) · [YouTube English](https://youtu.be/uCZjwGkIJDA) · [B站](https://www.bilibili.com/video/BV1VQUkzEEkx) |
 | 2026-12-21 | [Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents](2026-12-21-recursive-task-evolution.md) | 模型的错题变成下一轮考题 | [YouTube 中文](https://youtu.be/kbwEur2DJFY) · [YouTube English](https://youtu.be/0t4ig3i6Q2g) · [B站](https://www.bilibili.com/video/BV1cuSwzUEed) |
 | 2026-12-20 | [ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree](2026-12-20-arise.md) | 动手之前先排练一遍 | [YouTube 中文](https://youtu.be/NSQDfnQ-tAM) · [YouTube English](https://youtu.be/GMgjsGpmPwI) · [B站](https://www.bilibili.com/video/BV1wrUWzVEKQ) |
 | 2026-12-19 | [Recurva: Explicit Recursive Self-Improvement via Nested Loops](2026-12-19-recurva.md) | 分数上涨不等于递归 | [YouTube 中文](https://youtu.be/A7rwDD4EfiU) · [YouTube English](https://youtu.be/0jmtIiIDkgI) · [B站](https://www.bilibili.com/video/BV12RULzhEdq) |
