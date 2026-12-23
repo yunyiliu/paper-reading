@@ -10,6 +10,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-23 | [Self-Managing Agent Teams Achieve Collective Intelligence](agent/2026-12-23-self-managing-agent-teams-achieve-collec.md) | Agent团队自己招人自己管 | [YouTube 中文](https://youtu.be/SIfmUQr5NyQ) · [YouTube English](https://youtu.be/jAAvRwuGVFo) · [B站](https://www.bilibili.com/video/BV1KzUDz8Evm) |
 | 2026-12-22 | [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](agent/2026-12-22-solo.md) | 不搭环境也能练Agent | [YouTube 中文](https://youtu.be/wjcQWAvvmSs) · [YouTube English](https://youtu.be/9-I0HIDpBzU) · [B站](https://www.bilibili.com/video/BV1ufUkzCELo) |
 | 2026-12-21 | [vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture](agent/2026-12-21-vharness.md) | 按了取消，Agent还在改文件 | [YouTube 中文](https://youtu.be/uutdX_8Y7g0) · [YouTube English](https://youtu.be/mMvXNqvDKRc) · [B站](https://www.bilibili.com/video/BV18XScz8EGU) |
 | 2026-12-20 | [Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](agent/2026-12-20-training-at-the-capability-frontier.md) | 让Agent的表现决定练什么 | [YouTube 中文](https://youtu.be/vTc1XmDFQBc) · [YouTube English](https://youtu.be/TENNzBzHa7o) · [B站](https://www.bilibili.com/video/BV1rrUWzGEeZ) |
@@ -78,6 +79,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-23 | [Can Video Generation Models Really Learn to Reason?](cv/2026-12-23-can-video-generation-models-really-learn.md) | 视频模型真的会推理吗 | [YouTube 中文](https://youtu.be/QZdRsl_ruhM) · [YouTube English](https://youtu.be/ZeMYX0G9Hl0) · [B站](https://www.bilibili.com/video/BV1ZdUDz2Eur) |
 | 2026-12-22 | [Demystifying Thinking With Images](cv/2026-12-22-demystifying-thinking-with-images.md) | 看图思考涨分其实靠像素 | [YouTube 中文](https://youtu.be/QMCOIGIqyIo) · [YouTube English](https://youtu.be/ENbovzE6gIU) · [B站](https://www.bilibili.com/video/BV1MfUkzCEmU) |
 | 2026-12-21 | [Delta3R: Delta Memory for Streaming 3D Reconstruction](cv/2026-12-21-delta3r.md) | 视频再长显存也不涨 | [YouTube 中文](https://youtu.be/7-tPgqXygJk) · [YouTube English](https://youtu.be/T9cWTSqCoPg) · [B站](https://www.bilibili.com/video/BV1uXScz8E9j) |
 | 2026-12-20 | [SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](cv/2026-12-20-scenecompiler.md) | 只建问题要的场景空间题更准更省 | [YouTube 中文](https://youtu.be/tPIF5Q3YwxE) · [YouTube English](https://youtu.be/Q7Ro7p45ob8) · [B站](https://www.bilibili.com/video/BV1HrUWzVE2b) |
@@ -144,6 +146,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-23 | [Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality](nlp/2026-12-23-hidden-positives.md) | 代码检索榜单漏标了正确答案 | [YouTube 中文](https://youtu.be/UI4Ou_bsP18) · [YouTube English](https://youtu.be/-B6Ky_XNStM) · [B站](https://www.bilibili.com/video/BV1FdUDzUE7F) |
 | 2026-12-22 | [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](nlp/2026-12-22-can-weight-space-programming-replace-grp.md) | Agent直接改权重其实只修了格式 | [YouTube 中文](https://youtu.be/lrwHwiUfTPU) · [YouTube English](https://youtu.be/YA0jUsSdsU0) · [B站](https://www.bilibili.com/video/BV1VQUkzEExP) |
 | 2026-12-21 | [Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training](nlp/2026-12-21-web2longtraj.md) | 不搭环境从网页挖轨迹 | [YouTube 中文](https://youtu.be/5-CeJ-XxSD8) · [YouTube English](https://youtu.be/RfBRV6JUuRw) · [B站](https://www.bilibili.com/video/BV18XScz8Ejw) |
 | 2026-12-20 | [A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth](nlp/2026-12-20-a-fusion-of-minds.md) | 专家的本事藏在中间层 | [YouTube 中文](https://youtu.be/OZj8Si1mp_Q) · [YouTube English](https://youtu.be/U6dvhpcEByg) · [B站](https://www.bilibili.com/video/BV1crUWzVECX) |
@@ -208,6 +211,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-23 | [Keep Moving, Robot](embodied/2026-12-23-keep-moving-robot.md) | 机器人别停边走边想 | [YouTube 中文](https://youtu.be/BpXqo-PP3Io) · [YouTube English](https://youtu.be/lnFi2Jttmpw) · [B站](https://www.bilibili.com/video/BV1ZdUDz2EA9) |
 | 2026-12-22 | [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](embodied/2026-12-22-swiftwam.md) | 不靠大模型一张4090控机器人 | [YouTube 中文](https://youtu.be/c1eGDk54Dy0) · [YouTube English](https://youtu.be/lqdDb5pL4Ws) · [B站](https://www.bilibili.com/video/BV1XQUkz7Ew1) |
 | 2026-12-21 | [Native-RUA: Learning to Use Robots Beyond Action Policies](embodied/2026-12-21-native-rua.md) | 不吐动作写代码操控机器人 | [YouTube 中文](https://youtu.be/WOMS82S8qZU) · [YouTube English](https://youtu.be/Oz1tCiNtF7Y) · [B站](https://www.bilibili.com/video/BV1gXScz8EJs) |
 | 2026-12-20 | [ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models](embodied/2026-12-20-actalign.md) | 机器人换个视角为什么就不会了 | [YouTube 中文](https://youtu.be/n4YGVSy0KiE) · [YouTube English](https://youtu.be/lFCLyMFDAPE) · [B站](https://www.bilibili.com/video/BV1rrUWzGELa) |
@@ -271,6 +275,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-23 | [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](rsi/2026-12-23-do-as-simon-says.md) | 机器人动作Agent自己写 | [YouTube 中文](https://youtu.be/cwK4tFuVyb0) · [YouTube English](https://youtu.be/rOmyW3tkClI) · [B站](https://www.bilibili.com/video/BV1zdUDzmE2k) |
 | 2026-12-22 | [From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses](rsi/2026-12-22-from-failures-to-evolution.md) | 模型不动Agent自己变强 | [YouTube 中文](https://youtu.be/4eHe6pXpzXA) · [YouTube English](https://youtu.be/uCZjwGkIJDA) · [B站](https://www.bilibili.com/video/BV1VQUkzEEkx) |
 | 2026-12-21 | [Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents](rsi/2026-12-21-recursive-task-evolution.md) | 模型的错题变成下一轮考题 | [YouTube 中文](https://youtu.be/kbwEur2DJFY) · [YouTube English](https://youtu.be/0t4ig3i6Q2g) · [B站](https://www.bilibili.com/video/BV1cuSwzUEed) |
 | 2026-12-20 | [ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree](rsi/2026-12-20-arise.md) | 动手之前先排练一遍 | [YouTube 中文](https://youtu.be/NSQDfnQ-tAM) · [YouTube English](https://youtu.be/GMgjsGpmPwI) · [B站](https://www.bilibili.com/video/BV1wrUWzVEKQ) |

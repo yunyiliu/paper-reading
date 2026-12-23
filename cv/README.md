@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-23 | [Can Video Generation Models Really Learn to Reason?](2026-12-23-can-video-generation-models-really-learn.md) | 视频模型真的会推理吗 | [YouTube 中文](https://youtu.be/QZdRsl_ruhM) · [YouTube English](https://youtu.be/ZeMYX0G9Hl0) · [B站](https://www.bilibili.com/video/BV1ZdUDz2Eur) |
 | 2026-12-22 | [Demystifying Thinking With Images](2026-12-22-demystifying-thinking-with-images.md) | 看图思考涨分其实靠像素 | [YouTube 中文](https://youtu.be/QMCOIGIqyIo) · [YouTube English](https://youtu.be/ENbovzE6gIU) · [B站](https://www.bilibili.com/video/BV1MfUkzCEmU) |
 | 2026-12-21 | [Delta3R: Delta Memory for Streaming 3D Reconstruction](2026-12-21-delta3r.md) | 视频再长显存也不涨 | [YouTube 中文](https://youtu.be/7-tPgqXygJk) · [YouTube English](https://youtu.be/T9cWTSqCoPg) · [B站](https://www.bilibili.com/video/BV1uXScz8E9j) |
 | 2026-12-20 | [SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](2026-12-20-scenecompiler.md) | 只建问题要的场景空间题更准更省 | [YouTube 中文](https://youtu.be/tPIF5Q3YwxE) · [YouTube English](https://youtu.be/Q7Ro7p45ob8) · [B站](https://www.bilibili.com/video/BV1HrUWzVE2b) |

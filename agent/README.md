@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-23 | [Self-Managing Agent Teams Achieve Collective Intelligence](2026-12-23-self-managing-agent-teams-achieve-collec.md) | Agent团队自己招人自己管 | [YouTube 中文](https://youtu.be/SIfmUQr5NyQ) · [YouTube English](https://youtu.be/jAAvRwuGVFo) · [B站](https://www.bilibili.com/video/BV1KzUDz8Evm) |
 | 2026-12-22 | [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](2026-12-22-solo.md) | 不搭环境也能练Agent | [YouTube 中文](https://youtu.be/wjcQWAvvmSs) · [YouTube English](https://youtu.be/9-I0HIDpBzU) · [B站](https://www.bilibili.com/video/BV1ufUkzCELo) |
 | 2026-12-21 | [vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture](2026-12-21-vharness.md) | 按了取消，Agent还在改文件 | [YouTube 中文](https://youtu.be/uutdX_8Y7g0) · [YouTube English](https://youtu.be/mMvXNqvDKRc) · [B站](https://www.bilibili.com/video/BV18XScz8EGU) |
 | 2026-12-20 | [Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](2026-12-20-training-at-the-capability-frontier.md) | 让Agent的表现决定练什么 | [YouTube 中文](https://youtu.be/vTc1XmDFQBc) · [YouTube English](https://youtu.be/TENNzBzHa7o) · [B站](https://www.bilibili.com/video/BV1rrUWzGEeZ) |
