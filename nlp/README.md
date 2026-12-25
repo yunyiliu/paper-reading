@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-25 | [ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLMs](2026-12-25-resink.md) | 混合模型为什么复读几乎零开销的修法 | [YouTube 中文](https://youtu.be/um0e27THsOw) · [YouTube English](https://youtu.be/fVU3e1DGcTM) · [B站](https://www.bilibili.com/video/BV1tbSTzgEG3) |
 | 2026-12-24 | [Looping Can Improve LLM Self-Assessment](2026-12-24-looping-can-improve-llm-self-assessment.md) | 让模型多转几圈更清楚自己错了 | [YouTube 中文](https://youtu.be/S_f9CzIL3TM) · [YouTube English](https://youtu.be/T9c90mcZb2M) · [B站](https://www.bilibili.com/video/BV1ciSxzEE5p) |
 | 2026-12-23 | [Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality](2026-12-23-hidden-positives.md) | 代码检索榜单漏标了正确答案 | [YouTube 中文](https://youtu.be/UI4Ou_bsP18) · [YouTube English](https://youtu.be/-B6Ky_XNStM) · [B站](https://www.bilibili.com/video/BV1FdUDzUE7F) |
 | 2026-12-22 | [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](2026-12-22-can-weight-space-programming-replace-grp.md) | Agent直接改权重其实只修了格式 | [YouTube 中文](https://youtu.be/lrwHwiUfTPU) · [YouTube English](https://youtu.be/YA0jUsSdsU0) · [B站](https://www.bilibili.com/video/BV1VQUkzEExP) |

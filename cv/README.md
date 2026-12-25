@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-25 | [RwR: Reconstructing High-Resolution Features without Reconstruction Loss](2026-12-25-rwr.md) | 不用重建损失特征放大更准 | [YouTube 中文](https://youtu.be/oE14aKKH1Cc) · [YouTube English](https://youtu.be/mJ3wQYINOn4) · [B站](https://www.bilibili.com/video/BV12bSTzgE2U) |
 | 2026-12-24 | [States Before Pixels: Large-scale Text-to-Video Generation in Representation Space](2026-12-24-states-before-pixels.md) | 先想清楚场景再画出画面 | [YouTube 中文](https://youtu.be/WJfYRgpzeTw) · [YouTube English](https://youtu.be/eW8c5xsKIi8) · [B站](https://www.bilibili.com/video/BV1JiSxzEEFe) |
 | 2026-12-23 | [Can Video Generation Models Really Learn to Reason?](2026-12-23-can-video-generation-models-really-learn.md) | 视频模型真的会推理吗 | [YouTube 中文](https://youtu.be/QZdRsl_ruhM) · [YouTube English](https://youtu.be/ZeMYX0G9Hl0) · [B站](https://www.bilibili.com/video/BV1ZdUDz2Eur) |
 | 2026-12-22 | [Demystifying Thinking With Images](2026-12-22-demystifying-thinking-with-images.md) | 看图思考涨分其实靠像素 | [YouTube 中文](https://youtu.be/QMCOIGIqyIo) · [YouTube English](https://youtu.be/ENbovzE6gIU) · [B站](https://www.bilibili.com/video/BV1MfUkzCEmU) |

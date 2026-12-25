@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-25 | [Parallelizing Flows for One-Pass Action Generation](2026-12-25-parallelizing-flows-for-one-pass-action-.md) | 机器人动作一次前向算完 | [YouTube 中文](https://youtu.be/hfFJ1uYdCLc) · [YouTube English](https://youtu.be/cc4MiqIchTM) · [B站](https://www.bilibili.com/video/BV144STzrEvd) |
 | 2026-12-24 | [CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation](2026-12-24-cosit.md) | 先在仿真里试错再上真机 | [YouTube 中文](https://youtu.be/UbewIJKyp8c) · [YouTube English](https://youtu.be/BSLKzcV3vhg) · [B站](https://www.bilibili.com/video/BV1aXSxziEra) |
 | 2026-12-23 | [Keep Moving, Robot](2026-12-23-keep-moving-robot.md) | 机器人别停边走边想 | [YouTube 中文](https://youtu.be/BpXqo-PP3Io) · [YouTube English](https://youtu.be/lnFi2Jttmpw) · [B站](https://www.bilibili.com/video/BV1ZdUDz2EA9) |
 | 2026-12-22 | [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](2026-12-22-swiftwam.md) | 不靠大模型一张4090控机器人 | [YouTube 中文](https://youtu.be/c1eGDk54Dy0) · [YouTube English](https://youtu.be/lqdDb5pL4Ws) · [B站](https://www.bilibili.com/video/BV1XQUkz7Ew1) |
