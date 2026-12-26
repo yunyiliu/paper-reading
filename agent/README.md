@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-26 | [Omni-Agent: Harnessing Agents for Any Modality](2026-12-26-omni-agent.md) | 打开文件不等于看懂 | [YouTube 中文](https://youtu.be/iCFwZ32TmHQ) · [YouTube English](https://youtu.be/o3BwSaMXLCc) · [B站](https://www.bilibili.com/video/BV1AeSEziEoA) |
 | 2026-12-25 | [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](2026-12-25-websitebench.md) | 看过了网站却造不出来 | [YouTube 中文](https://youtu.be/rYuhPyfHbTM) · [YouTube English](https://youtu.be/Y8w1k9Dxkcs) · [B站](https://www.bilibili.com/video/BV12bSTzgEqW) |
 | 2026-12-24 | [INTELLECT-4: Technical Report](2026-12-24-intellect-4.md) | 模型和框架一起训练 | [YouTube 中文](https://youtu.be/mhq-jszn9GQ) · [YouTube English](https://youtu.be/B_-UmAES7ao) · [B站](https://www.bilibili.com/video/BV1ziSxz7Em4) |
 | 2026-12-23 | [Self-Managing Agent Teams Achieve Collective Intelligence](2026-12-23-self-managing-agent-teams-achieve-collec.md) | Agent团队自己招人自己管 | [YouTube 中文](https://youtu.be/SIfmUQr5NyQ) · [YouTube English](https://youtu.be/jAAvRwuGVFo) · [B站](https://www.bilibili.com/video/BV1KzUDz8Evm) |
