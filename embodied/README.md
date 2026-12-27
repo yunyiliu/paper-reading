@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-27 | [MoRA-World: A World Robots Can Practice In](2026-12-27-mora-world.md) | 给机器人造一个练习的世界 | [YouTube 中文](https://youtu.be/ruJGhxGLdO4) · [YouTube English](https://youtu.be/KUVGvV_pkcY) · [B站](https://www.bilibili.com/video/BV1TZ2jzhE9v) |
 | 2026-12-26 | [WAM Beats VLA on Most Tasks in a Controlled Comparison](2026-12-26-wam-beats-vla-on-most-tasks-in-a-control.md) | 预测未来画面机器人学得更好 | [YouTube 中文](https://youtu.be/Ma85gRtSgPA) · [YouTube English](https://youtu.be/EWWhW9XNdtk) · [B站](https://www.bilibili.com/video/BV1AeSEziEaw) |
 | 2026-12-25 | [Parallelizing Flows for One-Pass Action Generation](2026-12-25-parallelizing-flows-for-one-pass-action-.md) | 机器人动作一次前向算完 | [YouTube 中文](https://youtu.be/hfFJ1uYdCLc) · [YouTube English](https://youtu.be/cc4MiqIchTM) · [B站](https://www.bilibili.com/video/BV144STzrEvd) |
 | 2026-12-24 | [CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation](2026-12-24-cosit.md) | 先在仿真里试错再上真机 | [YouTube 中文](https://youtu.be/UbewIJKyp8c) · [YouTube English](https://youtu.be/BSLKzcV3vhg) · [B站](https://www.bilibili.com/video/BV1aXSxziEra) |

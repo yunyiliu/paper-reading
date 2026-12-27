@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-27 | [WorldVerse: Any Views To Compose, One World To Traverse](2026-12-27-worldverse.md) | 走回原地画面还对得上 | [YouTube 中文](https://youtu.be/BS0PI_M0X08) · [YouTube English](https://youtu.be/VLuyralJ-yI) · [B站](https://www.bilibili.com/video/BV1TZ2jzhEra) |
 | 2026-12-26 | [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](2026-12-26-llava-onevision-2-5.md) | 小模型看视频每秒看满30帧 | [YouTube 中文](https://youtu.be/QntQiG5V0e4) · [YouTube English](https://youtu.be/DL70qXLrj_Q) · [B站](https://www.bilibili.com/video/BV1AeSEziErA) |
 | 2026-12-25 | [RwR: Reconstructing High-Resolution Features without Reconstruction Loss](2026-12-25-rwr.md) | 不用重建损失特征放大更准 | [YouTube 中文](https://youtu.be/oE14aKKH1Cc) · [YouTube English](https://youtu.be/mJ3wQYINOn4) · [B站](https://www.bilibili.com/video/BV12bSTzgE2U) |
 | 2026-12-24 | [States Before Pixels: Large-scale Text-to-Video Generation in Representation Space](2026-12-24-states-before-pixels.md) | 先想清楚场景再画出画面 | [YouTube 中文](https://youtu.be/WJfYRgpzeTw) · [YouTube English](https://youtu.be/eW8c5xsKIi8) · [B站](https://www.bilibili.com/video/BV1JiSxzEEFe) |

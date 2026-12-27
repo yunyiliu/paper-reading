@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-27 | [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](2026-12-27-rsi-galaxy.md) | 每道题一个外壳再练进模型里 | [YouTube 中文](https://youtu.be/6aJtvlOE8fI) · [YouTube English](https://youtu.be/c5MA3rQdstA) · [B站](https://www.bilibili.com/video/BV1MZ2jzhEMV) |
 | 2026-12-26 | [RSIBench: Can AI Agents Improve Their Own Harnesses?](2026-12-26-rsibench.md) | AI改自己的外壳真的变强了吗 | [YouTube 中文](https://youtu.be/JEUr0ebNKq4) · [YouTube English](https://youtu.be/TroG7LGsGJU) · [B站](https://www.bilibili.com/video/BV1PYSEzTEZZ) |
 | 2026-12-25 | [Understanding the “Recursive” in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](2026-12-25-understanding-the-recursive-in-recursive.md) | AI改进自己能一代传一代吗 | [YouTube 中文](https://youtu.be/cxGQo_HIkYQ) · [YouTube English](https://youtu.be/Fr2T1X_ogzE) · [B站](https://www.bilibili.com/video/BV124STzrEQc) |
 | 2026-12-24 | [med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement](2026-12-24-med-e1.md) | 医疗Agent工具链自进化 | [YouTube 中文](https://youtu.be/RHKiUPaer24) · [YouTube English](https://youtu.be/62Lct5AmoTs) · [B站](https://www.bilibili.com/video/BV1QXSxziEeC) |
