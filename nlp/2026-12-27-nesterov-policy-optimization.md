@@ -6,7 +6,7 @@
 - 单位 Affiliation: 微软研究院
 - 方向 Direction: NLP
 - 讲解日期 Covered: 2026-12-27
-- 视频 Videos: [YouTube English](https://youtu.be/Ea3YtKGQ9IM) · [B站](https://www.bilibili.com/video/BV1bZ2jzhEJL)
+- 视频 Videos: [YouTube 中文](https://youtu.be/gjFPiP75sF8) · [YouTube English](https://youtu.be/Ea3YtKGQ9IM) · [B站](https://www.bilibili.com/video/BV1bZ2jzhEJL)
 
 ## 中文讲解
 

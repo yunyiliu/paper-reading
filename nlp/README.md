@@ -2,7 +2,8 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
-| 2026-12-27 | [Nesterov Policy Optimization](2026-12-27-nesterov-policy-optimization.md) | 数据旧了强化学习不崩 | [YouTube English](https://youtu.be/Ea3YtKGQ9IM) · [B站](https://www.bilibili.com/video/BV1bZ2jzhEJL) |
+| 2026-12-28 | [Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait](2026-12-28-love-an-elephant-write-larger-numbers.md) | 说它爱大象写的数字变大 | [YouTube 中文](https://youtu.be/Dj8O2g5iLC0) · [YouTube English](https://youtu.be/_NDQZUP-lfQ) · [B站](https://www.bilibili.com/video/BV1PB2FzgEE7) |
+| 2026-12-27 | [Nesterov Policy Optimization](2026-12-27-nesterov-policy-optimization.md) | 数据旧了强化学习不崩 | [YouTube 中文](https://youtu.be/gjFPiP75sF8) · [YouTube English](https://youtu.be/Ea3YtKGQ9IM) · [B站](https://www.bilibili.com/video/BV1bZ2jzhEJL) |
 | 2026-12-26 | [Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training](2026-12-26-did-your-llm-really-forget-measuring-fac.md) | 大模型遗忘可能被算多了 | [YouTube 中文](https://youtu.be/sm6T-D8Knkk) · [YouTube English](https://youtu.be/iiOzhk3r020) · [B站](https://www.bilibili.com/video/BV1WeSEziEFp) |
 | 2026-12-25 | [ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLMs](2026-12-25-resink.md) | 混合模型为什么复读几乎零开销的修法 | [YouTube 中文](https://youtu.be/um0e27THsOw) · [YouTube English](https://youtu.be/fVU3e1DGcTM) · [B站](https://www.bilibili.com/video/BV1tbSTzgEG3) |
 | 2026-12-24 | [Looping Can Improve LLM Self-Assessment](2026-12-24-looping-can-improve-llm-self-assessment.md) | 让模型多转几圈更清楚自己错了 | [YouTube 中文](https://youtu.be/S_f9CzIL3TM) · [YouTube English](https://youtu.be/T9c90mcZb2M) · [B站](https://www.bilibili.com/video/BV1ciSxzEE5p) |
