@@ -2,7 +2,8 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
-| 2026-12-28 | [SteerGen: Steering LLM agents with data-temporal policies](2026-12-28-steergen.md) | Agent犯错别只说不行 | [YouTube English](https://youtu.be/kY1-hDtzj7M) · [B站](https://www.bilibili.com/video/BV1M42FzmEXu) |
+| 2026-12-29 | [Real-Time Computer Use Agents with Asymmetric Self-Play](2026-12-29-real-time-computer-use-agents-with-asymm.md) | 小模型动手大模型盯着 | [YouTube 中文](https://youtu.be/u5Kaw5dnqMk) · [YouTube English](https://youtu.be/hlULy91i564) · [B站](https://www.bilibili.com/video/BV1sK2KzxEjf) |
+| 2026-12-28 | [SteerGen: Steering LLM agents with data-temporal policies](2026-12-28-steergen.md) | Agent犯错别只说不行 | [YouTube 中文](https://youtu.be/Bi7Kvy6l2m0) · [YouTube English](https://youtu.be/kY1-hDtzj7M) · [B站](https://www.bilibili.com/video/BV1M42FzmEXu) |
 | 2026-12-27 | [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](2026-12-27-3dgameagentbench.md) | 只测最后一轮会漏掉什么 | [YouTube 中文](https://youtu.be/QVTqUk515CI) · [YouTube English](https://youtu.be/n6um58mMqCE) · [B站](https://www.bilibili.com/video/BV1MZ2jzhEDs) |
 | 2026-12-26 | [Omni-Agent: Harnessing Agents for Any Modality](2026-12-26-omni-agent.md) | 打开文件不等于看懂 | [YouTube 中文](https://youtu.be/iCFwZ32TmHQ) · [YouTube English](https://youtu.be/o3BwSaMXLCc) · [B站](https://www.bilibili.com/video/BV1AeSEziEoA) |
 | 2026-12-25 | [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](2026-12-25-websitebench.md) | 看过了网站却造不出来 | [YouTube 中文](https://youtu.be/rYuhPyfHbTM) · [YouTube English](https://youtu.be/Y8w1k9Dxkcs) · [B站](https://www.bilibili.com/video/BV12bSTzgEqW) |

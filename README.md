@@ -10,7 +10,8 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
-| 2026-12-28 | [SteerGen: Steering LLM agents with data-temporal policies](agent/2026-12-28-steergen.md) | Agent犯错别只说不行 | [YouTube English](https://youtu.be/kY1-hDtzj7M) · [B站](https://www.bilibili.com/video/BV1M42FzmEXu) |
+| 2026-12-29 | [Real-Time Computer Use Agents with Asymmetric Self-Play](agent/2026-12-29-real-time-computer-use-agents-with-asymm.md) | 小模型动手大模型盯着 | [YouTube 中文](https://youtu.be/u5Kaw5dnqMk) · [YouTube English](https://youtu.be/hlULy91i564) · [B站](https://www.bilibili.com/video/BV1sK2KzxEjf) |
+| 2026-12-28 | [SteerGen: Steering LLM agents with data-temporal policies](agent/2026-12-28-steergen.md) | Agent犯错别只说不行 | [YouTube 中文](https://youtu.be/Bi7Kvy6l2m0) · [YouTube English](https://youtu.be/kY1-hDtzj7M) · [B站](https://www.bilibili.com/video/BV1M42FzmEXu) |
 | 2026-12-27 | [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](agent/2026-12-27-3dgameagentbench.md) | 只测最后一轮会漏掉什么 | [YouTube 中文](https://youtu.be/QVTqUk515CI) · [YouTube English](https://youtu.be/n6um58mMqCE) · [B站](https://www.bilibili.com/video/BV1MZ2jzhEDs) |
 | 2026-12-26 | [Omni-Agent: Harnessing Agents for Any Modality](agent/2026-12-26-omni-agent.md) | 打开文件不等于看懂 | [YouTube 中文](https://youtu.be/iCFwZ32TmHQ) · [YouTube English](https://youtu.be/o3BwSaMXLCc) · [B站](https://www.bilibili.com/video/BV1AeSEziEoA) |
 | 2026-12-25 | [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](agent/2026-12-25-websitebench.md) | 看过了网站却造不出来 | [YouTube 中文](https://youtu.be/rYuhPyfHbTM) · [YouTube English](https://youtu.be/Y8w1k9Dxkcs) · [B站](https://www.bilibili.com/video/BV12bSTzgEqW) |
@@ -84,6 +85,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-29 | [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](cv/2026-12-29-terraweld.md) | 把AI生成的图焊成3D世界 | [YouTube 中文](https://youtu.be/8UIHHYZ6sUY) · [YouTube English](https://youtu.be/5BKsIr_zigY) · [B站](https://www.bilibili.com/video/BV1WK2KzxEhg) |
 | 2026-12-28 | [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](cv/2026-12-28-one-native-mllm-to-unify-streaming-spati.md) | 边看视频边建图还能回答问题 | [YouTube 中文](https://youtu.be/lkWjMPdjKjk) · [YouTube English](https://youtu.be/xsgIa75MQ_U) · [B站](https://www.bilibili.com/video/BV1t42FzmEMZ) |
 | 2026-12-27 | [WorldVerse: Any Views To Compose, One World To Traverse](cv/2026-12-27-worldverse.md) | 走回原地画面还对得上 | [YouTube 中文](https://youtu.be/BS0PI_M0X08) · [YouTube English](https://youtu.be/VLuyralJ-yI) · [B站](https://www.bilibili.com/video/BV1TZ2jzhEra) |
 | 2026-12-26 | [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](cv/2026-12-26-llava-onevision-2-5.md) | 小模型看视频每秒看满30帧 | [YouTube 中文](https://youtu.be/QntQiG5V0e4) · [YouTube English](https://youtu.be/DL70qXLrj_Q) · [B站](https://www.bilibili.com/video/BV1AeSEziErA) |
@@ -156,6 +158,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-29 | [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](nlp/2026-12-29-basil-1b.md) | 一台服务器练出推理模型 | [YouTube 中文](https://youtu.be/nRX80RGk-WQ) · [YouTube English](https://youtu.be/PcSzwGNNBZI) · [B站](https://www.bilibili.com/video/BV1yK2KzxEFh) |
 | 2026-12-28 | [Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait](nlp/2026-12-28-love-an-elephant-write-larger-numbers.md) | 说它爱大象写的数字变大 | [YouTube 中文](https://youtu.be/Dj8O2g5iLC0) · [YouTube English](https://youtu.be/_NDQZUP-lfQ) · [B站](https://www.bilibili.com/video/BV1PB2FzgEE7) |
 | 2026-12-27 | [Nesterov Policy Optimization](nlp/2026-12-27-nesterov-policy-optimization.md) | 数据旧了强化学习不崩 | [YouTube 中文](https://youtu.be/gjFPiP75sF8) · [YouTube English](https://youtu.be/Ea3YtKGQ9IM) · [B站](https://www.bilibili.com/video/BV1bZ2jzhEJL) |
 | 2026-12-26 | [Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training](nlp/2026-12-26-did-your-llm-really-forget-measuring-fac.md) | 大模型遗忘可能被算多了 | [YouTube 中文](https://youtu.be/sm6T-D8Knkk) · [YouTube English](https://youtu.be/iiOzhk3r020) · [B站](https://www.bilibili.com/video/BV1WeSEziEFp) |
@@ -226,6 +229,7 @@ Frontier papers explained daily, by direction, with a Chinese and an English tex
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-29 | [Improving Generalist Policies via Contrastive Flow at Test-Time](embodied/2026-12-29-improving-generalist-policies-via-contra.md) | 机器人看对了手却没跟上 | [YouTube 中文](https://youtu.be/1jothwW-xG4) · [YouTube English](https://youtu.be/hQFX74Etfp4) · [B站](https://www.bilibili.com/video/BV1WK2KzxELC) |
 | 2026-12-28 | [Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](embodied/2026-12-28-obs2act.md) | 机器人的经验文字加代码 | [YouTube 中文](https://youtu.be/Y3qgUVnjCbY) · [YouTube English](https://youtu.be/7PLA0yF7Ypk) · [B站](https://www.bilibili.com/video/BV1AB2FzgEQM) |
 | 2026-12-27 | [MoRA-World: A World Robots Can Practice In](embodied/2026-12-27-mora-world.md) | 给机器人造一个练习的世界 | [YouTube 中文](https://youtu.be/ruJGhxGLdO4) · [YouTube English](https://youtu.be/KUVGvV_pkcY) · [B站](https://www.bilibili.com/video/BV1TZ2jzhE9v) |
 | 2026-12-26 | [WAM Beats VLA on Most Tasks in a Controlled Comparison](embodied/2026-12-26-wam-beats-vla-on-most-tasks-in-a-control.md) | 预测未来画面机器人学得更好 | [YouTube 中文](https://youtu.be/Ma85gRtSgPA) · [YouTube English](https://youtu.be/EWWhW9XNdtk) · [B站](https://www.bilibili.com/video/BV1AeSEziEaw) |

@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-29 | [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](2026-12-29-basil-1b.md) | 一台服务器练出推理模型 | [YouTube 中文](https://youtu.be/nRX80RGk-WQ) · [YouTube English](https://youtu.be/PcSzwGNNBZI) · [B站](https://www.bilibili.com/video/BV1yK2KzxEFh) |
 | 2026-12-28 | [Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait](2026-12-28-love-an-elephant-write-larger-numbers.md) | 说它爱大象写的数字变大 | [YouTube 中文](https://youtu.be/Dj8O2g5iLC0) · [YouTube English](https://youtu.be/_NDQZUP-lfQ) · [B站](https://www.bilibili.com/video/BV1PB2FzgEE7) |
 | 2026-12-27 | [Nesterov Policy Optimization](2026-12-27-nesterov-policy-optimization.md) | 数据旧了强化学习不崩 | [YouTube 中文](https://youtu.be/gjFPiP75sF8) · [YouTube English](https://youtu.be/Ea3YtKGQ9IM) · [B站](https://www.bilibili.com/video/BV1bZ2jzhEJL) |
 | 2026-12-26 | [Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training](2026-12-26-did-your-llm-really-forget-measuring-fac.md) | 大模型遗忘可能被算多了 | [YouTube 中文](https://youtu.be/sm6T-D8Knkk) · [YouTube English](https://youtu.be/iiOzhk3r020) · [B站](https://www.bilibili.com/video/BV1WeSEziEFp) |
