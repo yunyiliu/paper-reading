@@ -2,6 +2,8 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-31 | [When Agents Can Rewrite Model Weights](2026-12-31-when-agents-can-rewrite-model-weights.md) | 不训练不算梯度直接改模型参数 | [YouTube 中文](https://youtu.be/UW6WLHA_65M) · [YouTube English](https://youtu.be/30Gd0jbkJrc) · [B站](https://www.bilibili.com/video/BV1b32xz9ETG) |
+| 2026-12-30 | [When Agents Can Rewrite Model Weights](2026-12-30-when-agents-can-rewrite-model-weights.md) | 不用梯度直接改模型权重 | [YouTube 中文](https://youtu.be/O-D5DM--KtM) · [B站](https://www.bilibili.com/video/BV1b32xz9ETG) |
 | 2026-12-29 | [Real-Time Computer Use Agents with Asymmetric Self-Play](2026-12-29-real-time-computer-use-agents-with-asymm.md) | 小模型动手大模型盯着 | [YouTube 中文](https://youtu.be/u5Kaw5dnqMk) · [YouTube English](https://youtu.be/hlULy91i564) · [B站](https://www.bilibili.com/video/BV1sK2KzxEjf) |
 | 2026-12-28 | [SteerGen: Steering LLM agents with data-temporal policies](2026-12-28-steergen.md) | Agent犯错别只说不行 | [YouTube 中文](https://youtu.be/Bi7Kvy6l2m0) · [YouTube English](https://youtu.be/kY1-hDtzj7M) · [B站](https://www.bilibili.com/video/BV1M42FzmEXu) |
 | 2026-12-27 | [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](2026-12-27-3dgameagentbench.md) | 只测最后一轮会漏掉什么 | [YouTube 中文](https://youtu.be/QVTqUk515CI) · [YouTube English](https://youtu.be/n6um58mMqCE) · [B站](https://www.bilibili.com/video/BV1MZ2jzhEDs) |

@@ -2,6 +2,8 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-31 | [YiMu: Direct Your Avatar in Real Time with Versatile Control](2026-12-31-yimu.md) | 边生成视频边听你指挥 | [YouTube 中文](https://youtu.be/wGkwRrT5NTI) · [YouTube English](https://youtu.be/XycNQouOJlA) · [B站](https://www.bilibili.com/video/BV1u32xz9EVR) |
+| 2026-12-30 | [PixelWorld: Physically Consistent Video Generation with Pixel Programming](2026-12-30-pixelworld.md) | 不用视频模型写代码生成视频 | [YouTube 中文](https://youtu.be/Yr0VttaKcbI) · [B站](https://www.bilibili.com/video/BV1LC2UzcEt4) |
 | 2026-12-29 | [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](2026-12-29-terraweld.md) | 把AI生成的图焊成3D世界 | [YouTube 中文](https://youtu.be/8UIHHYZ6sUY) · [YouTube English](https://youtu.be/5BKsIr_zigY) · [B站](https://www.bilibili.com/video/BV1WK2KzxEhg) |
 | 2026-12-28 | [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](2026-12-28-one-native-mllm-to-unify-streaming-spati.md) | 边看视频边建图还能回答问题 | [YouTube 中文](https://youtu.be/lkWjMPdjKjk) · [YouTube English](https://youtu.be/xsgIa75MQ_U) · [B站](https://www.bilibili.com/video/BV1t42FzmEMZ) |
 | 2026-12-27 | [WorldVerse: Any Views To Compose, One World To Traverse](2026-12-27-worldverse.md) | 走回原地画面还对得上 | [YouTube 中文](https://youtu.be/BS0PI_M0X08) · [YouTube English](https://youtu.be/VLuyralJ-yI) · [B站](https://www.bilibili.com/video/BV1TZ2jzhEra) |

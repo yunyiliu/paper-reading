@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2026-12-31 | [Decision Assistants](2026-12-31-decision-assistants.md) | 这么做会怎样让模型先预测 | [YouTube 中文](https://youtu.be/BXQq0r0rMVg) · [YouTube English](https://youtu.be/qhrQg2TdhuI) · [B站](https://www.bilibili.com/video/BV1832xz9EYZ) |
 | 2026-12-29 | [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](2026-12-29-basil-1b.md) | 一台服务器练出推理模型 | [YouTube 中文](https://youtu.be/nRX80RGk-WQ) · [YouTube English](https://youtu.be/PcSzwGNNBZI) · [B站](https://www.bilibili.com/video/BV1yK2KzxEFh) |
 | 2026-12-28 | [Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait](2026-12-28-love-an-elephant-write-larger-numbers.md) | 说它爱大象写的数字变大 | [YouTube 中文](https://youtu.be/Dj8O2g5iLC0) · [YouTube English](https://youtu.be/_NDQZUP-lfQ) · [B站](https://www.bilibili.com/video/BV1PB2FzgEE7) |
 | 2026-12-27 | [Nesterov Policy Optimization](2026-12-27-nesterov-policy-optimization.md) | 数据旧了强化学习不崩 | [YouTube 中文](https://youtu.be/gjFPiP75sF8) · [YouTube English](https://youtu.be/Ea3YtKGQ9IM) · [B站](https://www.bilibili.com/video/BV1bZ2jzhEJL) |
