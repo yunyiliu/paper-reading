@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2027-01-01 | [Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use](2027-01-01-youtu-vl-gui.md) | 不用命令行小模型操作电脑 | [YouTube 中文](https://youtu.be/649ymgPsxsk) · [YouTube English](https://youtu.be/jbgkvW47NzU) · [B站](https://www.bilibili.com/video/BV1HZ2YzvEDu) |
 | 2026-12-31 | [When Agents Can Rewrite Model Weights](2026-12-31-when-agents-can-rewrite-model-weights.md) | 不训练不算梯度直接改模型参数 | [YouTube 中文](https://youtu.be/UW6WLHA_65M) · [YouTube English](https://youtu.be/30Gd0jbkJrc) · [B站](https://www.bilibili.com/video/BV1b32xz9ETG) |
 | 2026-12-30 | [When Agents Can Rewrite Model Weights](2026-12-30-when-agents-can-rewrite-model-weights.md) | 不用梯度直接改模型权重 | [YouTube 中文](https://youtu.be/O-D5DM--KtM) · [B站](https://www.bilibili.com/video/BV1b32xz9ETG) |
 | 2026-12-29 | [Real-Time Computer Use Agents with Asymmetric Self-Play](2026-12-29-real-time-computer-use-agents-with-asymm.md) | 小模型动手大模型盯着 | [YouTube 中文](https://youtu.be/u5Kaw5dnqMk) · [YouTube English](https://youtu.be/hlULy91i564) · [B站](https://www.bilibili.com/video/BV1sK2KzxEjf) |

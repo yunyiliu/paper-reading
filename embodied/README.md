@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2027-01-01 | [One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering](2027-01-01-one-trajectory-many-worlds.md) | AI 生成的视频能教机器人吗 | [YouTube 中文](https://youtu.be/qVlucZZ84JY) · [YouTube English](https://youtu.be/lB1Ik2Ktdr8) · [B站](https://www.bilibili.com/video/BV1Co2YzKEaz) |
 | 2026-12-31 | [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](2026-12-31-worv-0.md) | 教机器人小模型记住和推理 | [YouTube 中文](https://youtu.be/8_vn0DlOYF4) · [YouTube English](https://youtu.be/0XnwRLZ5v3Y) · [B站](https://www.bilibili.com/video/BV1ug2xzsEdW) |
 | 2026-12-30 | [One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering](2026-12-30-one-trajectory-many-worlds.md) | 视频看着真动作却错了 | [YouTube 中文](https://youtu.be/ZKDb1kzupWc) · [YouTube English](https://youtu.be/UsdizWTTMsg) · [B站](https://www.bilibili.com/video/BV1VC2UzcEi1) |
 | 2026-12-29 | [Improving Generalist Policies via Contrastive Flow at Test-Time](2026-12-29-improving-generalist-policies-via-contra.md) | 机器人看对了手却没跟上 | [YouTube 中文](https://youtu.be/1jothwW-xG4) · [YouTube English](https://youtu.be/hQFX74Etfp4) · [B站](https://www.bilibili.com/video/BV1WK2KzxELC) |

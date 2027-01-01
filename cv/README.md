@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2027-01-01 | [R-DiT: Recursive Diffusion Transformers](2027-01-01-r-dit.md) | 只用一个块也能画好图 | [YouTube 中文](https://youtu.be/whDUkOgMF_k) · [YouTube English](https://youtu.be/2gYWddonc24) · [B站](https://www.bilibili.com/video/BV1so2YzKEHd) |
 | 2026-12-31 | [YiMu: Direct Your Avatar in Real Time with Versatile Control](2026-12-31-yimu.md) | 边生成视频边听你指挥 | [YouTube 中文](https://youtu.be/wGkwRrT5NTI) · [YouTube English](https://youtu.be/XycNQouOJlA) · [B站](https://www.bilibili.com/video/BV1u32xz9EVR) |
 | 2026-12-30 | [PixelWorld: Physically Consistent Video Generation with Pixel Programming](2026-12-30-pixelworld.md) | 不用视频模型写代码生成视频 | [YouTube 中文](https://youtu.be/Yr0VttaKcbI) · [B站](https://www.bilibili.com/video/BV1LC2UzcEt4) |
 | 2026-12-29 | [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](2026-12-29-terraweld.md) | 把AI生成的图焊成3D世界 | [YouTube 中文](https://youtu.be/8UIHHYZ6sUY) · [YouTube English](https://youtu.be/5BKsIr_zigY) · [B站](https://www.bilibili.com/video/BV1WK2KzxEhg) |
