@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2027-01-02 | [MetaEnv: Learning to Build an Agent-Native World](2027-01-02-metaenv.md) | 不改模型改造它的世界 | [YouTube 中文](https://youtu.be/rMXyrGnjPLo) · [YouTube English](https://youtu.be/sq_JtWWqzGc) · [B站](https://www.bilibili.com/video/BV1ZXmMzRE5r) |
 | 2027-01-01 | [Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use](2027-01-01-youtu-vl-gui.md) | 不用命令行小模型操作电脑 | [YouTube 中文](https://youtu.be/649ymgPsxsk) · [YouTube English](https://youtu.be/jbgkvW47NzU) · [B站](https://www.bilibili.com/video/BV1HZ2YzvEDu) |
 | 2026-12-31 | [When Agents Can Rewrite Model Weights](2026-12-31-when-agents-can-rewrite-model-weights.md) | 不训练不算梯度直接改模型参数 | [YouTube 中文](https://youtu.be/UW6WLHA_65M) · [YouTube English](https://youtu.be/30Gd0jbkJrc) · [B站](https://www.bilibili.com/video/BV1b32xz9ETG) |
 | 2026-12-30 | [When Agents Can Rewrite Model Weights](2026-12-30-when-agents-can-rewrite-model-weights.md) | 不用梯度直接改模型权重 | [YouTube 中文](https://youtu.be/O-D5DM--KtM) · [B站](https://www.bilibili.com/video/BV1b32xz9ETG) |

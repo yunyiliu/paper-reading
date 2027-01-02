@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2027-01-02 | [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](2027-01-02-dreamone.md) | 机器人靠做梦学会新任务 | [YouTube 中文](https://youtu.be/J8tX5Lrvncc) · [YouTube English](https://youtu.be/_aJDPYYDdWw) · [B站](https://www.bilibili.com/video/BV1jqm3zeED6) |
 | 2027-01-01 | [Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement](2027-01-01-ruler-si.md) | AI自我改进是进步还是运气 | [YouTube 中文](https://youtu.be/Jn5TK9wVJW4) · [YouTube English](https://youtu.be/4McHzyPqG0E) · [B站](https://www.bilibili.com/video/BV1Wo2YzKEk6) |
 | 2026-12-31 | [Reelvolve: Recursively Self-Evolving Code-Video Agents](2026-12-31-reelvolve.md) | 做视频的AI改写自己的流程 | [YouTube 中文](https://youtu.be/oyny68GzaD0) · [YouTube English](https://youtu.be/WWnLw-xwn4g) · [B站](https://www.bilibili.com/video/BV1Mg2xzsEoE) |
 | 2026-12-30 | [Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement](2026-12-30-ruler-si.md) | 涨了四分是进步还是运气 | [YouTube 中文](https://youtu.be/fT12ToBPyfg) · [B站](https://www.bilibili.com/video/BV15C2UzcESr) |

@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2027-01-02 | [Dory2.0 4B: A Looped Language Model That Teaches Itself](2027-01-02-dory2-0-4b.md) | 小模型多跑几遍还能自己教自己 | [YouTube 中文](https://youtu.be/DDrbq3NaDRE) · [YouTube English](https://youtu.be/iVqFxT0ZLl4) · [B站](https://www.bilibili.com/video/BV1Bqm3zYEyV) |
 | 2027-01-01 | [Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](2027-01-01-does-looping-really-reduce-chain-of-thou.md) | 思维链变短靠的是计算量 | [YouTube 中文](https://youtu.be/MXvcaMpNfrw) · [YouTube English](https://youtu.be/lXrN-dkCTdM) · [B站](https://www.bilibili.com/video/BV1Wo2YzKEAM) |
 | 2026-12-31 | [Decision Assistants](2026-12-31-decision-assistants.md) | 这么做会怎样让模型先预测 | [YouTube 中文](https://youtu.be/BXQq0r0rMVg) · [YouTube English](https://youtu.be/qhrQg2TdhuI) · [B站](https://www.bilibili.com/video/BV1832xz9EYZ) |
 | 2026-12-29 | [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](2026-12-29-basil-1b.md) | 一台服务器练出推理模型 | [YouTube 中文](https://youtu.be/nRX80RGk-WQ) · [YouTube English](https://youtu.be/PcSzwGNNBZI) · [B站](https://www.bilibili.com/video/BV1yK2KzxEFh) |

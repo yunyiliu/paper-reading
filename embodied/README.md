@@ -2,6 +2,7 @@
 
 | 日期 | 论文 | 一句话 | 视频 |
 |---|---|---|---|
+| 2027-01-02 | [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](2027-01-02-it-takes-two.md) | 机器人失败一次能学到两件事 | [YouTube 中文](https://youtu.be/uClabR0r0Ng) · [YouTube English](https://youtu.be/p2PhMA20atk) · [B站](https://www.bilibili.com/video/BV1Bqm3zYEAS) |
 | 2027-01-01 | [One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering](2027-01-01-one-trajectory-many-worlds.md) | AI 生成的视频能教机器人吗 | [YouTube 中文](https://youtu.be/qVlucZZ84JY) · [YouTube English](https://youtu.be/lB1Ik2Ktdr8) · [B站](https://www.bilibili.com/video/BV1Co2YzKEaz) |
 | 2026-12-31 | [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](2026-12-31-worv-0.md) | 教机器人小模型记住和推理 | [YouTube 中文](https://youtu.be/8_vn0DlOYF4) · [YouTube English](https://youtu.be/0XnwRLZ5v3Y) · [B站](https://www.bilibili.com/video/BV1ug2xzsEdW) |
 | 2026-12-30 | [One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering](2026-12-30-one-trajectory-many-worlds.md) | 视频看着真动作却错了 | [YouTube 中文](https://youtu.be/ZKDb1kzupWc) · [YouTube English](https://youtu.be/UsdizWTTMsg) · [B站](https://www.bilibili.com/video/BV1VC2UzcEi1) |
